@@ -4,6 +4,12 @@
 
 The toolchain is pinned to Lean 4.37.0-rc2. [The Lake manifest](../lake-manifest.json) pins Mathlib and its dependencies. The core uses the Lean distribution alone. Python uses only its standard library.
 
+## Local verification record
+
+On 29 December 2026, a fresh build of the [published proof sources](https://github.com/yavkanade/what-survives/tree/1b701889cad2fc76ab58957a8fe167b7baf9c859) matched all 1,489 target types using the pinned package revisions. Lean's separate `leanchecker` executable replayed all 57 solution modules individually. The output of [Audit.lean](../Audit.lean) agreed with the dependency report for every name.
+
+Three in-memory tests of the source checks changed a numerical factor in a statement, inserted a proof hole into a solution and changed the axiom policy. Each change triggered a rejection. All checks were run locally by the project.
+
 ## Full check
 
 ```sh

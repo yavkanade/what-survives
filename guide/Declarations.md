@@ -2,7 +2,7 @@
 
 **Irek**
 
-Each link goes directly to its declaration. The environment column in the [module list](Modules.md) tells you which files require Mathlib. See [verification](Verification.md) for the scope of each check.
+Each link goes directly to its declaration. The [module list](Modules.md) groups files by whether they require Mathlib. See [verification](Verification.md) for the scope of each check.
 
 ## Balance
 
