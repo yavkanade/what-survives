@@ -1,0 +1,17 @@
+name = "what_survives"
+version = "0.1.0"
+defaultTargets = ["Results"]
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+[[lean_lib]]
+name = "Results"
+globs = ["Results.All"]
+[[lean_lib]]
+name = "Statements"
+globs = ["Statements.Core"]
+[[lean_lib]]
+name = "Challenge"
+[[lean_lib]]
+name = "Audit"

@@ -1,0 +1,1490 @@
+﻿theorem,module,proof_line,statement_line,axioms,same_signature_as,topic
+Balance.add,Balance,8,8,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.mul,Balance,14,11,propext,,Balanced designs for local comparison
+Balance.congr,Balance,22,14,Quot.sound propext,,Balanced designs for local comparison
+Balance.mono,Balance,27,17,propext,,Balanced designs for local comparison
+Balance.point,Balance,35,20,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.zeros,Balance,45,23,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.swap,Balance,50,25,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.saturated,Balance,60,29,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.rMass,Balance,118,76,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.stochastic,Balance,129,80,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.forces,Balance,133,83,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.rowMass,Balance,146,90,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.jointMass,Balance,157,94,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.outputMass,Balance,163,97,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.jointBound,Balance,167,100,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.jointExact,Balance,212,103,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.dominates,Balance,218,106,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.decompose,Balance,228,109,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Balance.Design.totalVariation,Balance,253,125,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.positive,Balance,288,140,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.mono,Balance,297,142,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.ratio,Balance,306,144,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.shape,Balance,327,152,Quot.sound propext,,Balanced designs for local comparison
+Subsets.append,Balance,349,156,propext,,Balanced designs for local comparison
+Subsets.count,Balance,354,158,Quot.sound propext,,Balanced designs for local comparison
+Subsets.legal_iff,Balance,381,168,Quot.sound propext,,Balanced designs for local comparison
+Subsets.dropOne,Balance,385,171,Quot.sound propext,,Balanced designs for local comparison
+Subsets.partition,Balance,399,174,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.balanced,Balance,417,179,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.bounded,Balance,430,183,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+Subsets.globalConverter,Balance,462,199,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.saturation,BatchA,9,9,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.inv101,BatchA,28,15,none,,Balanced designs for local comparison
+BatchA.cancel101,BatchA,32,18,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.partner101,BatchA,55,23,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.intersections101,BatchA,67,26,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.inverse101,BatchA,91,38,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.lift101,BatchA,97,42,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.exactCross,BatchA,110,46,Classical.choice Quot.sound propext,,Balanced designs for local comparison
+BatchA.ternaryRow,BatchA,129,50,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+BatchA.oddLower,BatchA,137,57,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+BatchA.evenLower,BatchA,141,60,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+BatchA.oddPath,BatchA,154,72,propext,,Path budgets and involutions
+BatchA.twoRows,BatchA,181,82,Classical.choice Quot.sound propext,,Success bounds for finite decoders
+BatchA.winsCost,BatchA,195,92,Classical.choice Quot.sound propext,,Success bounds for finite decoders
+BatchA.rowQuota,BatchA,206,95,Classical.choice Quot.sound propext,,Success bounds for finite decoders
+BatchA.allQuotas,BatchA,216,98,Classical.choice Quot.sound propext,,Success bounds for finite decoders
+BatchA.moments,BatchA,233,108,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+BatchA.coinPenalties,BatchA,242,112,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+BatchA.middleHidden,BatchA,253,120,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+BatchA.deletion,BatchA,260,124,none,,Budgets in a three-matrix model
+BatchA.budgets,BatchA,280,132,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+BatchB.agreement,BatchB,9,9,Classical.choice Quot.sound propext,,Erasures and errors in binary words
+BatchB.errorCriterion,BatchB,37,23,Classical.choice Quot.sound propext,,Erasures and errors in binary words
+BatchB.wordCriterion,BatchB,60,38,Classical.choice Quot.sound propext,,Erasures and errors in binary words
+BatchB.modFive,BatchB,106,47,Classical.choice Quot.sound propext,,A Gaussian-integer rotation
+BatchB.infiniteOrder,BatchB,116,50,Classical.choice Quot.sound propext,,A Gaussian-integer rotation
+BatchB.rotationOrder,BatchB,129,58,Classical.choice Quot.sound propext,,A Gaussian-integer rotation
+BatchB.signCapacity,BatchB,163,75,Classical.choice Quot.sound propext,,Ternary trees and bearing measurements
+BatchB.decodedBound,BatchB,184,78,Classical.choice Quot.sound propext,,Ternary trees and bearing measurements
+BatchB.fourCallTail,BatchB,212,82,none,,Ternary trees and bearing measurements
+BatchB.magCases,BatchB,219,89,Classical.choice Quot.sound propext,,Amplitude vectors and sign partitions
+BatchB.amplitude,BatchB,223,91,Classical.choice Quot.sound propext,,Amplitude vectors and sign partitions
+BatchB.sqMag,BatchB,238,100,propext,,Amplitude vectors and sign partitions
+BatchB.sqMono,BatchB,244,102,Classical.choice Quot.sound propext,,Amplitude vectors and sign partitions
+BatchB.bestSign,BatchB,251,104,Classical.choice Quot.sound propext,,Amplitude vectors and sign partitions
+BatchB.partition,BatchB,280,112,Classical.choice Quot.sound propext,,Amplitude vectors and sign partitions
+BatchB.sqNonneg,BatchB,302,124,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchB.powAdd,BatchB,309,126,propext,,A rational root test for a degree-fifteen polynomial
+BatchB.prodMon,BatchB,317,130,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchB.evenPos,BatchB,323,133,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchB.oddBound,BatchB,328,136,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchB.polyBound,BatchB,339,139,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchB.rationalRoot,BatchB,362,145,Classical.choice Quot.sound propext,,A rational root test for a degree-fifteen polynomial
+BatchC.p11small,BatchC,26,26,none,,Square-root bounds for small copy counts
+BatchC.p11first,BatchC,71,70,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.p11second,BatchC,73,72,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.p11third,BatchC,75,74,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.p12middle,BatchC,77,76,none,,Characteristic polynomials and qubit memory
+BatchC.p12full,BatchC,87,85,none,,Characteristic polynomials and qubit memory
+BatchC.p12hockey,BatchC,100,97,none,,Characteristic polynomials and qubit memory
+BatchC.p13shift,BatchC,107,99,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p13max,BatchC,118,102,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p13count,BatchC,136,111,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p13improve,BatchC,146,114,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.tangent,BatchC,153,119,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.tangentEq,BatchC,167,121,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.tangentSum,BatchC,172,123,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.balancedSum,BatchC,182,126,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.terminal,BatchC,193,129,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p13balanced,BatchC,207,132,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.distribute,BatchC,229,140,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p13exist,BatchC,251,144,Classical.choice Quot.sound propext,,Allocation across groups of eigenvalues
+BatchC.p14twoMeans,BatchC,281,151,Classical.choice Quot.sound propext,,Cleared branch comparisons for amplification
+BatchC.p14branch,BatchC,294,163,Classical.choice Quot.sound propext,,Cleared branch comparisons for amplification
+BatchC.p15reflection,BatchC,308,171,none,,Overlaps of two spectra
+BatchC.p15powers,BatchC,323,184,Classical.choice Quot.sound propext,,Overlaps of two spectra
+BatchC.p15overlap,BatchC,338,188,Classical.choice Quot.sound propext,,Overlaps of two spectra
+BatchD.rank3_max,BatchD,5,5,Classical.choice Quot.sound propext,,Coordinate maxima in dimension three
+BatchD.rank3_table,BatchD,10,9,Classical.choice Quot.sound propext,,Coordinate maxima in dimension three
+BatchD.rank3_solution,BatchD,17,15,Classical.choice Quot.sound propext,,Coordinate maxima in dimension three
+BatchD.diag_recurrence,BatchD,39,26,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.off_recurrence,BatchD,46,31,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.diag_closed,BatchD,52,35,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.off_closed,BatchD,60,38,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.word_flip,BatchD,72,41,none,,Predictive weights for adaptive previews
+BatchD.preview_joint,BatchD,88,54,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.preview_tv,BatchD,105,58,Classical.choice Quot.sound propext,,Predictive weights for adaptive previews
+BatchD.preview4_joint,BatchD,120,64,none,,Predictive weights for adaptive previews
+BatchD.bell_excess,BatchD,128,72,Classical.choice propext,,Filter identities for delayed recovery
+BatchD.antisym_excess,BatchD,134,76,Classical.choice propext,,Filter identities for delayed recovery
+BatchD.square_gap,BatchD,140,80,Classical.choice Quot.sound propext,,Filter identities for delayed recovery
+BatchD.filter_optimum,BatchD,156,83,Classical.choice Quot.sound propext,,Filter identities for delayed recovery
+BatchD.filter_equality,BatchD,168,87,Classical.choice Quot.sound propext,,Filter identities for delayed recovery
+BatchD.run_union,BatchD,189,90,Classical.choice Quot.sound propext,,Growth of translated runs
+BatchD.run_horizon,BatchD,203,97,Classical.choice Quot.sound propext,,Growth of translated runs
+BatchD.horizon_exact,BatchD,211,100,Classical.choice Quot.sound propext,,Growth of translated runs
+BatchD.walk_bound,BatchD,223,106,Classical.choice Quot.sound propext,,Return walks in a chain
+BatchD.first_walk,BatchD,242,112,Classical.choice Quot.sound propext,,Return walks in a chain
+BatchD.first_walk_attained,BatchD,261,117,Classical.choice Quot.sound propext,,Return walks in a chain
+BatchD.parity2,BatchD,283,129,none,,Return walks in a chain
+BatchE.qutritPeriods,BatchE,10,10,Classical.choice Quot.sound propext,,Threshold periods in storage
+BatchE.localMoves,BatchE,29,28,Classical.choice Quot.sound propext,,Threshold periods in storage
+BatchE.fill,BatchE,42,32,Classical.choice Quot.sound propext,,Threshold periods in storage
+BatchE.noBlockPeriod,BatchE,64,35,Classical.choice Quot.sound propext,,Threshold periods in storage
+BatchE.segmentSum,BatchE,100,44,Classical.choice Quot.sound propext,,Segment sums on a path
+BatchE.cycleLeaf,BatchE,115,47,Classical.choice Quot.sound propext,,Sign changes on a finite cycle
+BatchE.signCycle,BatchE,140,57,Classical.choice Quot.sound propext,,Sign changes on a finite cycle
+BatchE.pairedExpansion,BatchE,155,60,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.oneStep,BatchE,175,73,propext,,Two-pair expansions for hidden labels
+BatchE.totalsLinear,BatchE,192,82,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.wordsLinear,BatchE,201,85,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.prepend,BatchE,222,101,propext,,Two-pair expansions for hidden labels
+BatchE.sumZero,BatchE,226,104,Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.centeredStep,BatchE,237,106,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.offDiagonal,BatchE,249,114,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.diagonal,BatchE,261,118,Classical.choice Quot.sound propext,,Two-pair expansions for hidden labels
+BatchE.uniformSix,BatchE,291,123,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+BatchE.countMassFormula,BatchE,316,141,propext,,Perturbations preserving finite moments
+BatchE.observedIff,BatchE,326,148,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+BatchE.forecastSix,BatchE,349,152,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+BatchF.cycleMask,BatchF,5,5,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+BatchF.upperFour,BatchF,16,15,propext,,Separating permutations from their inverses
+BatchF.inverseFour,BatchF,28,27,propext,,Separating permutations from their inverses
+BatchF.lowerFour,BatchF,38,37,propext,,Separating permutations from their inverses
+BatchF.laguerreLoss,BatchF,42,40,Classical.choice Quot.sound propext,,A Laguerre coefficient deficit
+BatchF.laguerreProduct,BatchF,65,48,Classical.choice Quot.sound propext,,A Laguerre coefficient deficit
+BatchF.cubeBox,BatchF,100,65,none,,A scaled three-by-three matrix
+BatchF.discriminant,BatchF,107,72,Classical.choice Quot.sound propext,,A scaled three-by-three matrix
+BatchF.mixPreserves,BatchF,120,78,Classical.choice Quot.sound propext,,A scaled three-by-three matrix
+BatchF.coneComparison,BatchF,133,82,Classical.choice Quot.sound propext,,A scaled three-by-three matrix
+BatchF.coneDiscriminant,BatchF,149,87,Classical.choice Quot.sound propext,,A scaled three-by-three matrix
+BatchF.testingGap,BatchF,170,97,Classical.choice Quot.sound propext,,Testing bounds in total variation
+BatchF.testingL1,BatchF,194,103,Classical.choice Quot.sound propext,,Testing bounds in total variation
+BatchF.ratioReduction,BatchF,211,109,Classical.choice Quot.sound propext,,A recurrence on oscillator occupation levels
+BatchF.squareThreshold,BatchF,231,114,Classical.choice Quot.sound propext,,A recurrence on oscillator occupation levels
+BatchF.orbitPeak,BatchF,248,117,Classical.choice Quot.sound propext,,A recurrence on oscillator occupation levels
+Decks.forward_lower,Decks,53,53,propext,,Two lower bounds for ternary experiments
+Decks.backward_lower,Decks,70,56,Classical.choice propext,,Two lower bounds for ternary experiments
+Decks.forward_attains,Decks,100,59,propext,,Two lower bounds for ternary experiments
+Decks.backward_attains,Decks,111,63,propext,,Two lower bounds for ternary experiments
+Decks.directed_errors,Decks,123,68,Classical.choice propext,,Two lower bounds for ternary experiments
+Decks.every_grid,Decks,146,86,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.table,Envelope,19,19,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.bound,Envelope,35,26,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.crossing,Envelope,51,33,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.firstRange,Envelope,56,36,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.secondRange,Envelope,65,42,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.thirdRange,Envelope,73,46,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.uniform,Envelope,81,49,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.lowRows,Envelope,85,51,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.minimax,Envelope,94,55,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.middleRow,Envelope,114,60,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.highRow,Envelope,121,63,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Envelope.noInfo,Envelope,128,66,Classical.choice Quot.sound propext,,Two lower bounds for ternary experiments
+Halves.swap,Halves,14,14,none,,Separating permutations from their inverses
+Halves.onto,Halves,17,16,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.stays,Halves,67,21,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.sameSide,Halves,91,24,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.noLess,Halves,98,27,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.fixedLabel,Halves,116,30,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.pairsSize,Halves,126,37,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.pairsCover,Halves,140,39,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.designSize,Halves,154,44,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Halves.designSeparates,Halves,158,46,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Jacobi.firstVisit,Jacobi,12,12,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.perturbation,Jacobi,28,15,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.dotAdd,Jacobi,65,35,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.dotSpot,Jacobi,73,38,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.dotEntry,Jacobi,86,41,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.powerEq,Jacobi,100,47,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.matrixMoment,Jacobi,113,52,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.firstMoment,Jacobi,119,55,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.threeLaws,Jacobi,128,59,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.blockLaw,Jacobi,149,75,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.blockConstant,Jacobi,172,80,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.blockPair,Jacobi,176,83,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.leafConstant,Jacobi,200,100,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.leafPair,Jacobi,213,104,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.scorePair,Jacobi,239,112,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.hidden,Jacobi,253,116,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.evenBefore,Jacobi,260,121,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.evenArrival,Jacobi,266,125,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.nextMoment,Jacobi,295,129,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.revealed,Jacobi,307,140,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.yesLength,Jacobi,322,149,propext,,Budgets in a three-matrix model
+Jacobi.yesMoment,Jacobi,325,151,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.scores,Jacobi,341,163,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.lengthBounds,Jacobi,354,171,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.noCritical,Jacobi,373,177,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Jacobi.threshold,Jacobi,381,180,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Parity.chooseAbove,Parity,21,21,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.weightZero,Parity,31,23,propext,,Perturbations preserving finite moments
+Parity.weightNext,Parity,34,25,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.shiftSum,Parity,42,28,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.binomialDifference,Parity,54,33,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.diffAdd,Parity,69,36,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.diffScale,Parity,75,39,propext,,Perturbations preserving finite moments
+Parity.diffIndex,Parity,81,42,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.goneLater,Parity,97,48,propext,,Perturbations preserving finite moments
+Parity.goneIndex,Parity,105,51,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.polynomialOrder,Parity,115,58,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.goneProduct,Parity,125,60,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.alternatingKernel,Parity,159,64,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.prefixAdd,Parity,176,71,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.preserveTests,Parity,182,74,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.weightNonzero,Parity,189,79,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.leadingDifference,Parity,209,81,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.vanishingBlock,Parity,226,84,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.dropTrailing,Parity,235,87,propext,,Perturbations preserving finite moments
+Parity.noRelation,Parity,240,89,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.combineSpec,Parity,274,98,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.timesRootSpec,Parity,296,104,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.lastZero,Parity,306,112,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.firstCoordinates,Parity,318,115,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.nodeLength,Parity,359,123,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.nodeRoot,Parity,364,125,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.nodeNonzero,Parity,373,127,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.scaledEval,Parity,380,129,Classical.choice propext,,Perturbations preserving finite moments
+Parity.interpolate,Parity,388,132,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.residualSum,Parity,421,136,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.zeroPrefix,Parity,434,141,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.kernelClassification,Parity,441,144,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.positiveKernel,Parity,478,149,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.signPower,Parity,488,153,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.signConstraint,Parity,500,160,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+Parity.feasibleKernel,Parity,514,164,Classical.choice Quot.sound propext,,Perturbations preserving finite moments
+FixedSites.coin,Parity,538,178,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.wordOrder,Parity,550,188,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.positive,Parity,561,193,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.distinct,Parity,568,196,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.scale,Parity,575,201,propext,,Budgets in a three-matrix model
+FixedSites.affine,Parity,581,204,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.short,Parity,589,207,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.equalMass,Parity,593,210,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.normalizer,Parity,597,213,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.unchanged,Parity,616,224,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.midpoint,Parity,625,227,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.midpointScore,Parity,646,235,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.hidden,Parity,658,239,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+FixedSites.threeSites,Parity,668,247,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Recovery.threshold,Recovery,26,26,none,,Budgets in a three-matrix model
+Recovery.lowerCuts,Recovery,50,30,none,,Budgets in a three-matrix model
+Recovery.boundOnList,Recovery,76,53,Quot.sound propext,,Budgets in a three-matrix model
+Recovery.recovery_iff,Recovery,87,55,Classical.choice Quot.sound propext,,Budgets in a three-matrix model
+Rectangle.below,Rectangle,12,12,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.invBelow,Rectangle,19,14,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.invol,Rectangle,32,22,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.unrankAt,Rectangle,51,39,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.unrankInj,Rectangle,54,41,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.inverse,Rectangle,76,47,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.splitQuery,Rectangle,98,58,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.capacity,Rectangle,141,80,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.rectangle,Rectangle,154,82,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.diagonalInj,Rectangle,174,89,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.pigeonhole,Rectangle,184,94,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+Rectangle.adaptiveLower,Rectangle,204,98,Classical.choice Quot.sound propext,,Separating permutations from their inverses
+BatchC.Small.chooseBounds,Small,40,40,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.digitCoeff,Small,88,80,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.constP,Small,108,85,Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.varP,Small,111,87,Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.evalAdd,Small,119,94,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.addP,Small,129,96,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.evalScale,Small,135,99,propext,,Square-root bounds for small copy counts
+BatchC.Small.mulP,Small,142,102,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.powP,Small,155,105,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.homogP,Small,160,107,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.leftP,Small,168,109,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.rightP,Small,170,111,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.allRootBounds,Small,174,113,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.highDigits,Small,188,118,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.highZero,Small,201,121,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.certificate,Small,216,124,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+BatchC.Small.n02,Small,253,135,none,,Square-root bounds for small copy counts
+BatchC.Small.n03,Small,255,137,none,,Square-root bounds for small copy counts
+BatchC.Small.n04,Small,257,139,none,,Square-root bounds for small copy counts
+BatchC.Small.n05,Small,259,141,none,,Square-root bounds for small copy counts
+BatchC.Small.n06,Small,261,143,none,,Square-root bounds for small copy counts
+BatchC.Small.n07,Small,263,145,none,,Square-root bounds for small copy counts
+BatchC.Small.n08,Small,265,147,none,,Square-root bounds for small copy counts
+BatchC.Small.n09,Small,267,149,none,,Square-root bounds for small copy counts
+BatchC.Small.n10,Small,269,151,none,,Square-root bounds for small copy counts
+BatchC.Small.n11,Small,271,153,none,,Square-root bounds for small copy counts
+BatchC.Small.n12,Small,273,155,none,,Square-root bounds for small copy counts
+BatchC.Small.n13,Small,275,157,none,,Square-root bounds for small copy counts
+BatchC.Small.n14,Small,277,159,none,,Square-root bounds for small copy counts
+BatchC.Small.n15,Small,279,161,none,,Square-root bounds for small copy counts
+BatchC.Small.n16,Small,281,163,none,,Square-root bounds for small copy counts
+BatchC.Small.n17,Small,283,165,none,,Square-root bounds for small copy counts
+BatchC.Small.n18,Small,285,167,none,,Square-root bounds for small copy counts
+BatchC.Small.n19,Small,287,169,none,,Square-root bounds for small copy counts
+BatchC.Small.n20,Small,289,171,none,,Square-root bounds for small copy counts
+BatchC.Small.n21,Small,291,173,none,,Square-root bounds for small copy counts
+BatchC.Small.n22,Small,293,175,none,,Square-root bounds for small copy counts
+BatchC.Small.n23,Small,295,177,none,,Square-root bounds for small copy counts
+BatchC.Small.n24,Small,297,179,none,,Square-root bounds for small copy counts
+BatchC.Small.n25,Small,299,181,none,,Square-root bounds for small copy counts
+BatchC.Small.n26,Small,301,183,none,,Square-root bounds for small copy counts
+BatchC.Small.n27,Small,303,185,none,,Square-root bounds for small copy counts
+BatchC.Small.n28,Small,305,187,none,,Square-root bounds for small copy counts
+BatchC.Small.n29,Small,307,189,none,,Square-root bounds for small copy counts
+BatchC.Small.n30,Small,309,191,none,,Square-root bounds for small copy counts
+BatchC.Small.n31,Small,311,193,none,,Square-root bounds for small copy counts
+BatchC.Small.n32,Small,313,195,none,,Square-root bounds for small copy counts
+BatchC.Small.n33,Small,315,197,none,,Square-root bounds for small copy counts
+BatchC.Small.n34,Small,317,199,none,,Square-root bounds for small copy counts
+BatchC.Small.n35,Small,319,201,none,,Square-root bounds for small copy counts
+BatchC.Small.n36,Small,321,203,none,,Square-root bounds for small copy counts
+BatchC.Small.n37,Small,323,205,none,,Square-root bounds for small copy counts
+BatchC.Small.n38,Small,325,207,none,,Square-root bounds for small copy counts
+BatchC.Small.n39,Small,327,209,none,,Square-root bounds for small copy counts
+BatchC.Small.n40,Small,329,211,none,,Square-root bounds for small copy counts
+BatchC.Small.n41,Small,331,213,none,,Square-root bounds for small copy counts
+BatchC.Small.n42,Small,333,215,none,,Square-root bounds for small copy counts
+BatchC.Small.n43,Small,335,217,none,,Square-root bounds for small copy counts
+BatchC.Small.n44,Small,337,219,none,,Square-root bounds for small copy counts
+BatchC.Small.n45,Small,339,221,none,,Square-root bounds for small copy counts
+BatchC.Small.n46,Small,341,223,none,,Square-root bounds for small copy counts
+BatchC.Small.n47,Small,343,225,none,,Square-root bounds for small copy counts
+BatchC.Small.n48,Small,345,227,none,,Square-root bounds for small copy counts
+BatchC.Small.n49,Small,347,229,none,,Square-root bounds for small copy counts
+BatchC.Small.n50,Small,349,231,none,,Square-root bounds for small copy counts
+BatchC.Small.n51,Small,351,233,none,,Square-root bounds for small copy counts
+BatchC.Small.n52,Small,353,235,none,,Square-root bounds for small copy counts
+BatchC.Small.n53,Small,355,237,none,,Square-root bounds for small copy counts
+BatchC.Small.n54,Small,357,239,none,,Square-root bounds for small copy counts
+BatchC.Small.n55,Small,359,241,none,,Square-root bounds for small copy counts
+BatchC.Small.n56,Small,361,243,none,,Square-root bounds for small copy counts
+BatchC.Small.n57,Small,363,245,none,,Square-root bounds for small copy counts
+BatchC.Small.n58,Small,365,247,none,,Square-root bounds for small copy counts
+BatchC.Small.n59,Small,367,249,none,,Square-root bounds for small copy counts
+BatchC.Small.n60,Small,369,251,none,,Square-root bounds for small copy counts
+BatchC.Small.n61,Small,371,253,none,,Square-root bounds for small copy counts
+BatchC.Small.n62,Small,373,255,none,,Square-root bounds for small copy counts
+BatchC.Small.n63,Small,375,257,none,,Square-root bounds for small copy counts
+BatchC.Small.n64,Small,377,259,none,,Square-root bounds for small copy counts
+BatchC.Small.n65,Small,379,261,none,,Square-root bounds for small copy counts
+BatchC.Small.n66,Small,381,263,none,,Square-root bounds for small copy counts
+BatchC.Small.n67,Small,383,265,none,,Square-root bounds for small copy counts
+BatchC.Small.n68,Small,385,267,none,,Square-root bounds for small copy counts
+BatchC.Small.n69,Small,387,269,none,,Square-root bounds for small copy counts
+BatchC.Small.n70,Small,389,271,none,,Square-root bounds for small copy counts
+BatchC.Small.n71,Small,391,273,none,,Square-root bounds for small copy counts
+BatchC.Small.n72,Small,393,275,none,,Square-root bounds for small copy counts
+BatchC.Small.n73,Small,395,277,none,,Square-root bounds for small copy counts
+BatchC.Small.n74,Small,397,279,none,,Square-root bounds for small copy counts
+BatchC.Small.n75,Small,399,281,none,,Square-root bounds for small copy counts
+BatchC.Small.n76,Small,401,283,none,,Square-root bounds for small copy counts
+BatchC.Small.n77,Small,403,285,none,,Square-root bounds for small copy counts
+BatchC.Small.n78,Small,405,287,none,,Square-root bounds for small copy counts
+BatchC.Small.n79,Small,407,289,none,,Square-root bounds for small copy counts
+BatchC.Small.n80,Small,409,291,none,,Square-root bounds for small copy counts
+BatchC.Small.n81,Small,411,293,none,,Square-root bounds for small copy counts
+BatchC.Small.n82,Small,413,295,none,,Square-root bounds for small copy counts
+BatchC.Small.n83,Small,415,297,none,,Square-root bounds for small copy counts
+BatchC.Small.n84,Small,417,299,none,,Square-root bounds for small copy counts
+BatchC.Small.n85,Small,419,301,none,,Square-root bounds for small copy counts
+BatchC.Small.n86,Small,421,303,none,,Square-root bounds for small copy counts
+BatchC.Small.n87,Small,423,305,none,,Square-root bounds for small copy counts
+BatchC.Small.n88,Small,425,307,none,,Square-root bounds for small copy counts
+BatchC.Small.n89,Small,427,309,none,,Square-root bounds for small copy counts
+BatchC.Small.n90,Small,429,311,none,,Square-root bounds for small copy counts
+BatchC.Small.n91,Small,431,313,none,,Square-root bounds for small copy counts
+BatchC.Small.n92,Small,433,315,none,,Square-root bounds for small copy counts
+BatchC.Small.n93,Small,435,317,none,,Square-root bounds for small copy counts
+BatchC.Small.n94,Small,437,319,none,,Square-root bounds for small copy counts
+BatchC.Small.n95,Small,439,321,none,,Square-root bounds for small copy counts
+BatchC.Small.n96,Small,441,323,none,,Square-root bounds for small copy counts
+BatchC.Small.n97,Small,443,325,none,,Square-root bounds for small copy counts
+BatchC.Small.n98,Small,445,327,none,,Square-root bounds for small copy counts
+BatchC.Small.n99,Small,447,329,none,,Square-root bounds for small copy counts
+BatchC.Small.smallSizes,Small,449,331,Classical.choice Quot.sound propext,,Square-root bounds for small copy counts
+Bernstein.ext,Bernstein,10,10,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.linear,Bernstein,18,13,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.add,Bernstein,28,16,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.dbl,Bernstein,32,19,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.leftValue,Bernstein,39,24,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.reversed,Bernstein,60,30,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.rightValue,Bernstein,73,33,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.hom,Bernstein,77,36,propext,,One-switch tests for Bernoulli mixtures
+Bernstein.nonneg,Bernstein,89,42,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.split,Bernstein,99,45,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.scalarEv,Bernstein,116,52,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.commute,Bernstein,124,55,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.leftSlice,Bernstein,154,76,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.rightSlice,Bernstein,163,79,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.rotateValue,Bernstein,169,82,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Bernstein.cubeSound,Bernstein,177,85,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+PhotonInterval.recurrence,Photon,35,35,none,,Laguerre recurrences and photon counts
+PhotonInterval.minima,Photon,52,50,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+PhotonInterval.positive,Photon,65,62,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+PhotonInterval.intervalSigns,Photon,93,66,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+Six.adPrior,Six,44,44,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.mixPrior,Six,45,46,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.dominate,Six,87,88,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.cap,Six,105,99,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.mixtureBound,Six,135,112,Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.merge0,Six,141,114,propext,,One-switch tests for Bernoulli mixtures
+Six.merge1,Six,148,119,propext,,One-switch tests for Bernoulli mixtures
+Six.merge2,Six,156,125,propext,,One-switch tests for Bernoulli mixtures
+Six.merge3,Six,165,132,propext,,One-switch tests for Bernoulli mixtures
+Six.merge4,Six,175,140,propext,,One-switch tests for Bernoulli mixtures
+Six.merge5,Six,186,149,propext,,One-switch tests for Bernoulli mixtures
+Six.node0,Six,198,159,none,,One-switch tests for Bernoulli mixtures
+Six.node1,Six,201,161,none,,One-switch tests for Bernoulli mixtures
+Six.node2,Six,204,163,none,,One-switch tests for Bernoulli mixtures
+Six.node3,Six,207,165,none,,One-switch tests for Bernoulli mixtures
+Six.node4,Six,210,167,propext,,One-switch tests for Bernoulli mixtures
+Six.node5,Six,213,169,none,,One-switch tests for Bernoulli mixtures
+Six.node6,Six,216,171,none,,One-switch tests for Bernoulli mixtures
+Six.node7,Six,219,173,none,,One-switch tests for Bernoulli mixtures
+Six.node8,Six,222,175,propext,,One-switch tests for Bernoulli mixtures
+Six.node9,Six,225,177,none,,One-switch tests for Bernoulli mixtures
+Six.node10,Six,228,179,none,,One-switch tests for Bernoulli mixtures
+Six.node11,Six,231,181,none,,One-switch tests for Bernoulli mixtures
+Six.node12,Six,234,183,none,,One-switch tests for Bernoulli mixtures
+Six.node13,Six,237,185,propext,,One-switch tests for Bernoulli mixtures
+Six.node14,Six,240,187,none,,One-switch tests for Bernoulli mixtures
+Six.node15,Six,243,189,none,,One-switch tests for Bernoulli mixtures
+Six.node16,Six,246,191,propext,,One-switch tests for Bernoulli mixtures
+Six.node17,Six,249,193,propext,,One-switch tests for Bernoulli mixtures
+Six.node18,Six,252,195,none,,One-switch tests for Bernoulli mixtures
+Six.node19,Six,255,197,none,,One-switch tests for Bernoulli mixtures
+Six.node20,Six,258,199,none,,One-switch tests for Bernoulli mixtures
+Six.node21,Six,261,201,propext,,One-switch tests for Bernoulli mixtures
+Six.node22,Six,264,203,none,,One-switch tests for Bernoulli mixtures
+Six.node23,Six,267,205,none,,One-switch tests for Bernoulli mixtures
+Six.node24,Six,270,207,none,,One-switch tests for Bernoulli mixtures
+Six.node25,Six,273,209,none,,One-switch tests for Bernoulli mixtures
+Six.node26,Six,276,211,propext,,One-switch tests for Bernoulli mixtures
+Six.node27,Six,279,213,none,,One-switch tests for Bernoulli mixtures
+Six.node28,Six,282,215,none,,One-switch tests for Bernoulli mixtures
+Six.node29,Six,285,217,propext,,One-switch tests for Bernoulli mixtures
+Six.node30,Six,288,219,propext,,One-switch tests for Bernoulli mixtures
+Six.node31,Six,291,221,none,,One-switch tests for Bernoulli mixtures
+Six.node32,Six,294,223,none,,One-switch tests for Bernoulli mixtures
+Six.node33,Six,297,225,none,,One-switch tests for Bernoulli mixtures
+Six.node34,Six,300,227,none,,One-switch tests for Bernoulli mixtures
+Six.node35,Six,303,229,propext,,One-switch tests for Bernoulli mixtures
+Six.node36,Six,306,231,none,,One-switch tests for Bernoulli mixtures
+Six.node37,Six,309,233,none,,One-switch tests for Bernoulli mixtures
+Six.node38,Six,312,235,none,,One-switch tests for Bernoulli mixtures
+Six.node39,Six,315,237,propext,,One-switch tests for Bernoulli mixtures
+Six.node40,Six,318,239,none,,One-switch tests for Bernoulli mixtures
+Six.node41,Six,321,241,none,,One-switch tests for Bernoulli mixtures
+Six.node42,Six,324,243,propext,,One-switch tests for Bernoulli mixtures
+Six.node43,Six,327,245,none,,One-switch tests for Bernoulli mixtures
+Six.node44,Six,330,247,none,,One-switch tests for Bernoulli mixtures
+Six.node45,Six,333,249,propext,,One-switch tests for Bernoulli mixtures
+Six.node46,Six,336,251,propext,,One-switch tests for Bernoulli mixtures
+Six.node47,Six,339,253,none,,One-switch tests for Bernoulli mixtures
+Six.node48,Six,342,255,none,,One-switch tests for Bernoulli mixtures
+Six.node49,Six,345,257,propext,,One-switch tests for Bernoulli mixtures
+Six.node50,Six,348,259,none,,One-switch tests for Bernoulli mixtures
+Six.node51,Six,351,261,propext,,One-switch tests for Bernoulli mixtures
+Six.node52,Six,354,263,propext,,One-switch tests for Bernoulli mixtures
+Six.node53,Six,357,265,propext,,One-switch tests for Bernoulli mixtures
+Six.node54,Six,360,267,none,,One-switch tests for Bernoulli mixtures
+Six.node55,Six,363,269,none,,One-switch tests for Bernoulli mixtures
+Six.node56,Six,366,271,none,,One-switch tests for Bernoulli mixtures
+Six.node57,Six,369,273,propext,,One-switch tests for Bernoulli mixtures
+Six.node58,Six,372,275,none,,One-switch tests for Bernoulli mixtures
+Six.node59,Six,375,277,none,,One-switch tests for Bernoulli mixtures
+Six.node60,Six,378,279,none,,One-switch tests for Bernoulli mixtures
+Six.node61,Six,381,281,none,,One-switch tests for Bernoulli mixtures
+Six.node62,Six,384,283,propext,,One-switch tests for Bernoulli mixtures
+Six.node63,Six,387,285,none,,One-switch tests for Bernoulli mixtures
+Six.node64,Six,390,287,none,,One-switch tests for Bernoulli mixtures
+Six.node65,Six,393,289,propext,,One-switch tests for Bernoulli mixtures
+Six.node66,Six,396,291,propext,,One-switch tests for Bernoulli mixtures
+Six.node67,Six,399,293,none,,One-switch tests for Bernoulli mixtures
+Six.node68,Six,402,295,none,,One-switch tests for Bernoulli mixtures
+Six.node69,Six,405,297,none,,One-switch tests for Bernoulli mixtures
+Six.node70,Six,408,299,propext,,One-switch tests for Bernoulli mixtures
+Six.node71,Six,411,301,none,,One-switch tests for Bernoulli mixtures
+Six.node72,Six,414,303,none,,One-switch tests for Bernoulli mixtures
+Six.node73,Six,417,305,none,,One-switch tests for Bernoulli mixtures
+Six.node74,Six,420,307,propext,,One-switch tests for Bernoulli mixtures
+Six.node75,Six,423,309,none,,One-switch tests for Bernoulli mixtures
+Six.node76,Six,426,311,none,,One-switch tests for Bernoulli mixtures
+Six.node77,Six,429,313,propext,,One-switch tests for Bernoulli mixtures
+Six.node78,Six,432,315,none,,One-switch tests for Bernoulli mixtures
+Six.node79,Six,435,317,none,,One-switch tests for Bernoulli mixtures
+Six.node80,Six,438,319,propext,,One-switch tests for Bernoulli mixtures
+Six.node81,Six,441,321,propext,,One-switch tests for Bernoulli mixtures
+Six.node82,Six,444,323,none,,One-switch tests for Bernoulli mixtures
+Six.node83,Six,447,325,none,,One-switch tests for Bernoulli mixtures
+Six.node84,Six,450,327,propext,,One-switch tests for Bernoulli mixtures
+Six.node85,Six,453,329,none,,One-switch tests for Bernoulli mixtures
+Six.node86,Six,456,331,propext,,One-switch tests for Bernoulli mixtures
+Six.node87,Six,459,333,propext,,One-switch tests for Bernoulli mixtures
+Six.node88,Six,462,335,propext,,One-switch tests for Bernoulli mixtures
+Six.node89,Six,465,337,none,,One-switch tests for Bernoulli mixtures
+Six.node90,Six,468,339,none,,One-switch tests for Bernoulli mixtures
+Six.node91,Six,471,341,none,,One-switch tests for Bernoulli mixtures
+Six.node92,Six,474,343,none,,One-switch tests for Bernoulli mixtures
+Six.node93,Six,477,345,propext,,One-switch tests for Bernoulli mixtures
+Six.node94,Six,480,347,none,,One-switch tests for Bernoulli mixtures
+Six.node95,Six,483,349,none,,One-switch tests for Bernoulli mixtures
+Six.node96,Six,486,351,propext,,One-switch tests for Bernoulli mixtures
+Six.node97,Six,489,353,propext,,One-switch tests for Bernoulli mixtures
+Six.node98,Six,492,355,none,,One-switch tests for Bernoulli mixtures
+Six.node99,Six,495,357,none,,One-switch tests for Bernoulli mixtures
+Six.node100,Six,498,359,none,,One-switch tests for Bernoulli mixtures
+Six.node101,Six,501,361,propext,,One-switch tests for Bernoulli mixtures
+Six.node102,Six,504,363,none,,One-switch tests for Bernoulli mixtures
+Six.node103,Six,507,365,none,,One-switch tests for Bernoulli mixtures
+Six.node104,Six,510,367,none,,One-switch tests for Bernoulli mixtures
+Six.node105,Six,513,369,propext,,One-switch tests for Bernoulli mixtures
+Six.node106,Six,516,371,none,,One-switch tests for Bernoulli mixtures
+Six.node107,Six,519,373,none,,One-switch tests for Bernoulli mixtures
+Six.node108,Six,522,375,propext,,One-switch tests for Bernoulli mixtures
+Six.node109,Six,525,377,propext,,One-switch tests for Bernoulli mixtures
+Six.node110,Six,528,379,none,,One-switch tests for Bernoulli mixtures
+Six.node111,Six,531,381,none,,One-switch tests for Bernoulli mixtures
+Six.node112,Six,534,383,propext,,One-switch tests for Bernoulli mixtures
+Six.node113,Six,537,385,none,,One-switch tests for Bernoulli mixtures
+Six.node114,Six,540,387,none,,One-switch tests for Bernoulli mixtures
+Six.node115,Six,543,389,propext,,One-switch tests for Bernoulli mixtures
+Six.node116,Six,546,391,propext,,One-switch tests for Bernoulli mixtures
+Six.node117,Six,549,393,none,,One-switch tests for Bernoulli mixtures
+Six.node118,Six,552,395,none,,One-switch tests for Bernoulli mixtures
+Six.node119,Six,555,397,propext,,One-switch tests for Bernoulli mixtures
+Six.node120,Six,558,399,none,,One-switch tests for Bernoulli mixtures
+Six.node121,Six,561,401,propext,,One-switch tests for Bernoulli mixtures
+Six.node122,Six,564,403,propext,,One-switch tests for Bernoulli mixtures
+Six.node123,Six,567,405,propext,,One-switch tests for Bernoulli mixtures
+Six.node124,Six,570,407,none,,One-switch tests for Bernoulli mixtures
+Six.node125,Six,573,409,none,,One-switch tests for Bernoulli mixtures
+Six.node126,Six,576,411,propext,,One-switch tests for Bernoulli mixtures
+Six.node127,Six,579,413,none,,One-switch tests for Bernoulli mixtures
+Six.node128,Six,582,415,none,,One-switch tests for Bernoulli mixtures
+Six.node129,Six,585,417,propext,,One-switch tests for Bernoulli mixtures
+Six.node130,Six,588,419,propext,,One-switch tests for Bernoulli mixtures
+Six.node131,Six,591,421,none,,One-switch tests for Bernoulli mixtures
+Six.node132,Six,594,423,propext,,One-switch tests for Bernoulli mixtures
+Six.node133,Six,597,425,propext,,One-switch tests for Bernoulli mixtures
+Six.node134,Six,600,427,propext,,One-switch tests for Bernoulli mixtures
+Six.node135,Six,603,429,propext,,One-switch tests for Bernoulli mixtures
+Six.node136,Six,606,431,none,,One-switch tests for Bernoulli mixtures
+Six.node137,Six,609,433,none,,One-switch tests for Bernoulli mixtures
+Six.node138,Six,612,435,none,,One-switch tests for Bernoulli mixtures
+Six.node139,Six,615,437,propext,,One-switch tests for Bernoulli mixtures
+Six.node140,Six,618,439,none,,One-switch tests for Bernoulli mixtures
+Six.node141,Six,621,441,none,,One-switch tests for Bernoulli mixtures
+Six.node142,Six,624,443,none,,One-switch tests for Bernoulli mixtures
+Six.node143,Six,627,445,propext,,One-switch tests for Bernoulli mixtures
+Six.node144,Six,630,447,none,,One-switch tests for Bernoulli mixtures
+Six.node145,Six,633,449,none,,One-switch tests for Bernoulli mixtures
+Six.node146,Six,636,451,propext,,One-switch tests for Bernoulli mixtures
+Six.node147,Six,639,453,propext,,One-switch tests for Bernoulli mixtures
+Six.node148,Six,642,455,none,,One-switch tests for Bernoulli mixtures
+Six.node149,Six,645,457,none,,One-switch tests for Bernoulli mixtures
+Six.node150,Six,648,459,none,,One-switch tests for Bernoulli mixtures
+Six.node151,Six,651,461,propext,,One-switch tests for Bernoulli mixtures
+Six.node152,Six,654,463,none,,One-switch tests for Bernoulli mixtures
+Six.node153,Six,657,465,none,,One-switch tests for Bernoulli mixtures
+Six.node154,Six,660,467,propext,,One-switch tests for Bernoulli mixtures
+Six.node155,Six,663,469,none,,One-switch tests for Bernoulli mixtures
+Six.node156,Six,666,471,none,,One-switch tests for Bernoulli mixtures
+Six.node157,Six,669,473,propext,,One-switch tests for Bernoulli mixtures
+Six.node158,Six,672,475,propext,,One-switch tests for Bernoulli mixtures
+Six.node159,Six,675,477,none,,One-switch tests for Bernoulli mixtures
+Six.node160,Six,678,479,none,,One-switch tests for Bernoulli mixtures
+Six.node161,Six,681,481,propext,,One-switch tests for Bernoulli mixtures
+Six.node162,Six,684,483,none,,One-switch tests for Bernoulli mixtures
+Six.node163,Six,687,485,propext,,One-switch tests for Bernoulli mixtures
+Six.node164,Six,690,487,propext,,One-switch tests for Bernoulli mixtures
+Six.node165,Six,693,489,propext,,One-switch tests for Bernoulli mixtures
+Six.node166,Six,696,491,none,,One-switch tests for Bernoulli mixtures
+Six.node167,Six,699,493,none,,One-switch tests for Bernoulli mixtures
+Six.node168,Six,702,495,none,,One-switch tests for Bernoulli mixtures
+Six.node169,Six,705,497,propext,,One-switch tests for Bernoulli mixtures
+Six.node170,Six,708,499,none,,One-switch tests for Bernoulli mixtures
+Six.node171,Six,711,501,none,,One-switch tests for Bernoulli mixtures
+Six.node172,Six,714,503,propext,,One-switch tests for Bernoulli mixtures
+Six.node173,Six,717,505,propext,,One-switch tests for Bernoulli mixtures
+Six.node174,Six,720,507,none,,One-switch tests for Bernoulli mixtures
+Six.node175,Six,723,509,none,,One-switch tests for Bernoulli mixtures
+Six.node176,Six,726,511,propext,,One-switch tests for Bernoulli mixtures
+Six.node177,Six,729,513,none,,One-switch tests for Bernoulli mixtures
+Six.node178,Six,732,515,none,,One-switch tests for Bernoulli mixtures
+Six.node179,Six,735,517,propext,,One-switch tests for Bernoulli mixtures
+Six.node180,Six,738,519,propext,,One-switch tests for Bernoulli mixtures
+Six.node181,Six,741,521,none,,One-switch tests for Bernoulli mixtures
+Six.node182,Six,744,523,none,,One-switch tests for Bernoulli mixtures
+Six.node183,Six,747,525,propext,,One-switch tests for Bernoulli mixtures
+Six.node184,Six,750,527,none,,One-switch tests for Bernoulli mixtures
+Six.node185,Six,753,529,propext,,One-switch tests for Bernoulli mixtures
+Six.node186,Six,756,531,propext,,One-switch tests for Bernoulli mixtures
+Six.node187,Six,759,533,propext,,One-switch tests for Bernoulli mixtures
+Six.node188,Six,762,535,none,,One-switch tests for Bernoulli mixtures
+Six.node189,Six,765,537,none,,One-switch tests for Bernoulli mixtures
+Six.node190,Six,768,539,propext,,One-switch tests for Bernoulli mixtures
+Six.node191,Six,771,541,none,,One-switch tests for Bernoulli mixtures
+Six.node192,Six,774,543,none,,One-switch tests for Bernoulli mixtures
+Six.node193,Six,777,545,propext,,One-switch tests for Bernoulli mixtures
+Six.node194,Six,780,547,propext,,One-switch tests for Bernoulli mixtures
+Six.node195,Six,783,549,none,,One-switch tests for Bernoulli mixtures
+Six.node196,Six,786,551,propext,,One-switch tests for Bernoulli mixtures
+Six.node197,Six,789,553,propext,,One-switch tests for Bernoulli mixtures
+Six.node198,Six,792,555,propext,,One-switch tests for Bernoulli mixtures
+Six.node199,Six,795,557,propext,,One-switch tests for Bernoulli mixtures
+Six.node200,Six,798,559,none,,One-switch tests for Bernoulli mixtures
+Six.node201,Six,801,561,none,,One-switch tests for Bernoulli mixtures
+Six.node202,Six,804,563,propext,,One-switch tests for Bernoulli mixtures
+Six.node203,Six,807,565,none,,One-switch tests for Bernoulli mixtures
+Six.node204,Six,810,567,none,,One-switch tests for Bernoulli mixtures
+Six.node205,Six,813,569,propext,,One-switch tests for Bernoulli mixtures
+Six.node206,Six,816,571,propext,,One-switch tests for Bernoulli mixtures
+Six.node207,Six,819,573,none,,One-switch tests for Bernoulli mixtures
+Six.node208,Six,822,575,none,,One-switch tests for Bernoulli mixtures
+Six.node209,Six,825,577,propext,,One-switch tests for Bernoulli mixtures
+Six.node210,Six,828,579,none,,One-switch tests for Bernoulli mixtures
+Six.node211,Six,831,581,propext,,One-switch tests for Bernoulli mixtures
+Six.node212,Six,834,583,propext,,One-switch tests for Bernoulli mixtures
+Six.node213,Six,837,585,propext,,One-switch tests for Bernoulli mixtures
+Six.node214,Six,840,587,none,,One-switch tests for Bernoulli mixtures
+Six.node215,Six,843,589,none,,One-switch tests for Bernoulli mixtures
+Six.node216,Six,846,591,propext,,One-switch tests for Bernoulli mixtures
+Six.node217,Six,849,593,none,,One-switch tests for Bernoulli mixtures
+Six.node218,Six,852,595,none,,One-switch tests for Bernoulli mixtures
+Six.node219,Six,855,597,propext,,One-switch tests for Bernoulli mixtures
+Six.node220,Six,858,599,propext,,One-switch tests for Bernoulli mixtures
+Six.node221,Six,861,601,none,,One-switch tests for Bernoulli mixtures
+Six.node222,Six,864,603,propext,,One-switch tests for Bernoulli mixtures
+Six.node223,Six,867,605,propext,,One-switch tests for Bernoulli mixtures
+Six.node224,Six,870,607,propext,,One-switch tests for Bernoulli mixtures
+Six.node225,Six,873,609,propext,,One-switch tests for Bernoulli mixtures
+Six.node226,Six,876,611,none,,One-switch tests for Bernoulli mixtures
+Six.node227,Six,879,613,none,,One-switch tests for Bernoulli mixtures
+Six.node228,Six,882,615,propext,,One-switch tests for Bernoulli mixtures
+Six.node229,Six,885,617,none,,One-switch tests for Bernoulli mixtures
+Six.node230,Six,888,619,none,,One-switch tests for Bernoulli mixtures
+Six.node231,Six,891,621,propext,,One-switch tests for Bernoulli mixtures
+Six.node232,Six,894,623,propext,,One-switch tests for Bernoulli mixtures
+Six.node233,Six,897,625,none,,One-switch tests for Bernoulli mixtures
+Six.node234,Six,900,627,propext,,One-switch tests for Bernoulli mixtures
+Six.node235,Six,903,629,none,,One-switch tests for Bernoulli mixtures
+Six.node236,Six,906,631,propext,,One-switch tests for Bernoulli mixtures
+Six.node237,Six,909,633,propext,,One-switch tests for Bernoulli mixtures
+Six.node238,Six,912,635,propext,,One-switch tests for Bernoulli mixtures
+Six.node239,Six,915,637,none,,One-switch tests for Bernoulli mixtures
+Six.node240,Six,918,639,propext,,One-switch tests for Bernoulli mixtures
+Six.node241,Six,921,641,propext,,One-switch tests for Bernoulli mixtures
+Six.node242,Six,924,643,propext,,One-switch tests for Bernoulli mixtures
+Six.node243,Six,927,645,propext,,One-switch tests for Bernoulli mixtures
+Six.node244,Six,930,647,propext,,One-switch tests for Bernoulli mixtures
+Six.node245,Six,933,649,none,,One-switch tests for Bernoulli mixtures
+Six.node246,Six,936,651,none,,One-switch tests for Bernoulli mixtures
+Six.node247,Six,939,653,propext,,One-switch tests for Bernoulli mixtures
+Six.node248,Six,942,655,none,,One-switch tests for Bernoulli mixtures
+Six.node249,Six,945,657,none,,One-switch tests for Bernoulli mixtures
+Six.node250,Six,948,659,propext,,One-switch tests for Bernoulli mixtures
+Six.node251,Six,951,661,propext,,One-switch tests for Bernoulli mixtures
+Six.node252,Six,954,663,none,,One-switch tests for Bernoulli mixtures
+Six.node253,Six,957,665,none,,One-switch tests for Bernoulli mixtures
+Six.node254,Six,960,667,propext,,One-switch tests for Bernoulli mixtures
+Six.node255,Six,963,669,none,,One-switch tests for Bernoulli mixtures
+Six.node256,Six,966,671,propext,,One-switch tests for Bernoulli mixtures
+Six.node257,Six,969,673,propext,,One-switch tests for Bernoulli mixtures
+Six.node258,Six,972,675,propext,,One-switch tests for Bernoulli mixtures
+Six.node259,Six,975,677,none,,One-switch tests for Bernoulli mixtures
+Six.node260,Six,978,679,none,,One-switch tests for Bernoulli mixtures
+Six.node261,Six,981,681,propext,,One-switch tests for Bernoulli mixtures
+Six.node262,Six,984,683,propext,,One-switch tests for Bernoulli mixtures
+Six.node263,Six,987,685,none,,One-switch tests for Bernoulli mixtures
+Six.node264,Six,990,687,propext,,One-switch tests for Bernoulli mixtures
+Six.node265,Six,993,689,propext,,One-switch tests for Bernoulli mixtures
+Six.node266,Six,996,691,propext,,One-switch tests for Bernoulli mixtures
+Six.node267,Six,999,693,propext,,One-switch tests for Bernoulli mixtures
+Six.node268,Six,1002,695,none,,One-switch tests for Bernoulli mixtures
+Six.node269,Six,1005,697,propext,,One-switch tests for Bernoulli mixtures
+Six.node270,Six,1008,699,propext,,One-switch tests for Bernoulli mixtures
+Six.node271,Six,1011,701,propext,,One-switch tests for Bernoulli mixtures
+Six.node272,Six,1014,703,propext,,One-switch tests for Bernoulli mixtures
+Six.node273,Six,1017,705,propext,,One-switch tests for Bernoulli mixtures
+Six.node274,Six,1020,707,propext,,One-switch tests for Bernoulli mixtures
+Six.adaptiveBound,Six,1023,709,propext,,One-switch tests for Bernoulli mixtures
+Six.allPlans,Six,1028,711,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.covers,Six,1048,728,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.eleven,Six,1063,731,none,,One-switch tests for Bernoulli mixtures
+Six.exhaustive,Six,1065,733,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.schedule,Six,1073,739,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.lottery,Six,1081,746,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.mixedSchedules,Six,1097,750,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+Six.mixedPlans,Six,1105,754,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewC24.covered,Trace24,135,135,Classical.choice Quot.sound propext,,Cubic inequalities for qubit transitions
+NewC24.allLowerIndices,Trace24,153,139,none,,Cubic inequalities for qubit transitions
+NewC24.allLeafIntervals,Trace24,157,143,none,,Cubic inequalities for qubit transitions
+NewC24.allUpperIndices,Trace24,160,146,none,,Cubic inequalities for qubit transitions
+NewC24.allUpperBounds,Trace24,169,155,none,,Cubic inequalities for qubit transitions
+NewC24.upperBoundAt,Trace24,171,157,Quot.sound propext,,Cubic inequalities for qubit transitions
+NewC24.allLowerCovers,Trace24,175,160,Classical.choice Quot.sound propext,,Cubic inequalities for qubit transitions
+NewA.curtailed,VolIA,5,5,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.outgoing,VolIA,13,8,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.prefixCriterion,VolIA,22,16,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.interval,VolIA,53,32,Classical.choice Quot.sound propext,,Grading error and benchmark selection
+NewA.binaryEnds,VolIA,72,36,Classical.choice Quot.sound propext,,Grading error and benchmark selection
+NewA.winner,VolIA,83,40,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.gradeSharp,VolIA,117,49,Classical.choice Quot.sound propext,,Grading error and benchmark selection
+NewA.auditWidth,VolIA,137,54,Classical.choice Quot.sound propext,,Grading error and benchmark selection
+NewA.protectedFallback,VolIA,143,58,none,,Grading error and benchmark selection
+NewA.reversal,VolIA,167,82,Classical.choice propext,,Rank reversals in adaptive voting
+NewA.sumTail,VolIA,179,94,propext,,Rank reversals in adaptive voting
+NewA.initialBlock,VolIA,184,96,propext,,Rank reversals in adaptive voting
+NewA.fiveWitness,VolIA,197,101,Classical.choice propext,,Rank reversals in adaptive voting
+NewA.farkasRows,VolIA,204,108,Classical.choice Quot.sound propext,,Rank reversals in adaptive voting
+NewA.lensIncreasing,VolIA,227,118,Classical.choice Quot.sound propext,,Moment constraints after zero detections
+NewA.lensDecreasing,VolIA,243,122,Classical.choice Quot.sound propext,,Moment constraints after zero detections
+NewA.lensCorners,VolIA,251,126,Classical.choice Quot.sound propext,,Moment constraints after zero detections
+NewA.lensFlat,VolIA,254,129,Classical.choice Quot.sound propext,,Moment constraints after zero detections
+NewA.lensMidpoint,VolIA,272,133,Classical.choice Quot.sound propext,,Moment constraints after zero detections
+NewA.sectorLower,VolIA,287,144,Classical.choice Quot.sound propext,,Sector recurrences for estimation and cloning
+NewA.sectorUpper,VolIA,307,148,Classical.choice Quot.sound propext,,Sector recurrences for estimation and cloning
+NewA.sectorCap,VolIA,326,152,Classical.choice Quot.sound propext,,Sector recurrences for estimation and cloning
+NewA.enlarged,VolIA,336,159,Quot.sound propext,,Propagation through overlapping supports
+NewA.enlargeSize,VolIA,341,162,Quot.sound propext,,Propagation through overlapping supports
+NewA.supportGrowth,VolIA,366,173,Classical.choice Quot.sound propext,,Propagation through overlapping supports
+NewA.locality,VolIA,378,177,Classical.choice Quot.sound propext,,Propagation through overlapping supports
+NewA.deviation,VolIA,388,182,Classical.choice Quot.sound propext,,Pivot costs in adaptive tomography
+NewA.certificate,VolIA,398,185,Classical.choice Quot.sound propext,,Pivot costs in adaptive tomography
+NewA.scanBudget,VolIA,441,199,Classical.choice Quot.sound propext,,Pivot costs in adaptive tomography
+NewA.scanCap,VolIA,469,204,Classical.choice Quot.sound propext,,Pivot costs in adaptive tomography
+NewA.adaptiveCount,VolIA,489,207,Classical.choice Quot.sound propext,,Pivot costs in adaptive tomography
+NewA.extraProbe,VolIA,496,210,none,,Pivot costs in adaptive tomography
+NewA.localCross,VolIA,512,226,Classical.choice Quot.sound propext,,Rank matches and quadratic transport
+NewA.rankCross,VolIA,518,230,Classical.choice Quot.sound propext,,Rank matches and quadratic transport
+NewA.rankMatches,VolIA,542,237,Classical.choice Quot.sound propext,,Rank matches and quadratic transport
+NewA.lostFormula,VolIA,558,246,Classical.choice Quot.sound propext,,Dyadic column counts for real sections
+NewA.dyadicFloorSum,VolIA,584,262,Classical.choice Quot.sound propext,,Dyadic column counts for real sections
+NewA.shiftFloor,VolIA,600,265,propext,,Dyadic column counts for real sections
+NewA.binarySum,VolIA,608,268,Classical.choice Quot.sound propext,,Dyadic column counts for real sections
+NewA.lostColumns,VolIA,618,271,Classical.choice Quot.sound propext,,Dyadic column counts for real sections
+NewA.summationByParts,VolIA,632,282,Classical.choice Quot.sound propext,,Prefix sums in a Schmidt-number bound
+NewA.positiveTotal,VolIA,643,285,Classical.choice Quot.sound propext,,Prefix sums in a Schmidt-number bound
+NewA.strictPrefix,VolIA,657,288,Classical.choice Quot.sound propext,,Prefix sums in a Schmidt-number bound
+NewA.spectralComparison,VolIA,677,293,Classical.choice Quot.sound propext,,Prefix sums in a Schmidt-number bound
+NewA.recoverRectangle,VolIA,691,299,Classical.choice Quot.sound propext,,Prefix sums in a Schmidt-number bound
+NewA.flipRank,VolIA,707,308,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.aucUpper,VolIA,717,316,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.aucBounds,VolIA,730,320,Classical.choice Quot.sound propext,,Reader panels and stopping rules
+NewA.aucTight,VolIA,741,326,propext,,Reader panels and stopping rules
+NewA.leaves30_40,VolIA,784,364,none,,Rank reversals in adaptive voting
+NewA.leaves40_40,VolIA,797,377,none,,Rank reversals in adaptive voting
+NewA.leaves40_54,VolIA,818,398,none,,Rank reversals in adaptive voting
+NewA.cutTranslation,VolIA,826,406,Classical.choice Quot.sound propext,,Rank reversals in adaptive voting
+NewA.offsetTotal,VolIA,833,410,propext,,Rank reversals in adaptive voting
+NewA.strictCost,VolIA,851,425,Classical.choice Quot.sound propext,,Rank reversals in adaptive voting
+NewB.coverSubset,VolIB,5,5,Classical.choice Quot.sound propext,,Packing and list fidelity
+NewB.packingBound,VolIB,21,8,Classical.choice Quot.sound propext,,Packing and list fidelity
+NewB.powerDifference,VolIB,37,14,Classical.choice Quot.sound propext,,Packing and list fidelity
+NewB.listFidelity,VolIB,49,17,Classical.choice Quot.sound propext,,Packing and list fidelity
+NewB.effectiveBoard,VolIB,73,34,Quot.sound,,Sorting plans under transposed inputs
+NewB.replayIdentity,VolIB,87,38,Quot.sound,,Sorting plans under transposed inputs
+NewB.firstDifference,VolIB,104,46,propext,,Sorting plans under transposed inputs
+NewB.oblivious,VolIB,123,55,none,,Sorting plans under transposed inputs
+NewB.binaryRange,VolIB,140,67,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.binaryEndpoints,VolIB,155,72,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.splitIntervals,VolIB,171,79,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.nonemptyRanges,VolIB,197,99,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.priorRange,VolIB,210,102,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.goldTotal,VolIB,232,105,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.lowerSupport,VolIB,244,112,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.upperSupport,VolIB,258,114,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.sumSupport,VolIB,274,116,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.globalSupport,VolIB,287,119,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.interval,VolIB,303,122,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.validBetween,VolIB,315,125,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.priorInterval,VolIB,328,129,Classical.choice Quot.sound propext,,Binary review and feasible priors
+NewB.thermalFactor,VolIB,340,134,Classical.choice Quot.sound propext,,Cleared thermal factors on fixed-rank orbits
+NewB.thermalSum,VolIB,360,142,Classical.choice Quot.sound propext,,Cleared thermal factors on fixed-rank orbits
+NewB.tilted,VolIB,374,150,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.repairFormula,VolIB,388,158,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.exactPower,VolIB,397,161,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.repairPositive,VolIB,412,165,Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.dotCongr,VolIB,425,175,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.dotZero,VolIB,431,178,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.crossDot,VolIB,438,181,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.missingDirection,VolIB,447,184,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.sqPositive,VolIB,491,187,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.normPositive,VolIB,499,189,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.gramObstruction,VolIB,515,195,Classical.choice Quot.sound propext,,Moment repair for Gaussian constellations
+NewB.zeroBranch,VolIB,542,211,none,,Zero transcripts in kernel quadrature
+NewB.adaptiveError,VolIB,553,217,Classical.choice Quot.sound propext,,Zero transcripts in kernel quadrature
+NewB.hermiteStep,VolIB,568,224,Classical.choice Quot.sound propext,,Zero transcripts in kernel quadrature
+NewB.hermiteSquare,VolIB,574,228,Classical.choice Quot.sound propext,,Zero transcripts in kernel quadrature
+NewB.propagatedBound,VolIB,584,232,propext,,Zero transcripts in kernel quadrature
+NewB.hermiteRatio,VolIB,608,245,Classical.choice Quot.sound propext,,Zero transcripts in kernel quadrature
+NewB.tmLength,VolIB,626,253,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmAppend,VolIB,635,259,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmFlip,VolIB,643,262,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmDifference,VolIB,653,269,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmMoments,VolIB,660,272,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.lagJoin,VolIB,681,284,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.lagFlip,VolIB,698,288,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmEnds,VolIB,709,290,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.tmLag,VolIB,728,293,Classical.choice Quot.sound propext,,Detection histories and Thue–Morse blocks
+NewB.leafLaw,VolIB,762,313,Classical.choice Quot.sound propext,,Comparison trees and chord bounds
+NewB.chordIdentity,VolIB,775,318,Classical.choice Quot.sound propext,,Comparison trees and chord bounds
+NewB.extreme,VolIB,782,321,Classical.choice Quot.sound propext,,Comparison trees and chord bounds
+NewB.chord,VolIB,789,324,Classical.choice Quot.sound propext,,Comparison trees and chord bounds
+NewB.strictChord,VolIB,805,327,Classical.choice Quot.sound propext,,Comparison trees and chord bounds
+NewB.fallingFac,VolIB,833,342,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.risingFac,VolIB,844,345,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.eigenFac,VolIB,853,349,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.eigenPositive,VolIB,861,352,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.eigenRatio,VolIB,870,354,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.eigenDecreases,VolIB,878,357,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.eigenTail,VolIB,887,364,Classical.choice Quot.sound propext,,Long-horizon prediction after zero detections
+NewB.walkDelta,VolIB,902,373,Classical.choice Quot.sound propext,,Sign sums for adding a qubit
+NewB.steinStep,VolIB,910,376,Classical.choice Quot.sound propext,,Sign sums for adding a qubit
+NewB.stein,VolIB,918,380,Classical.choice Quot.sound propext,,Sign sums for adding a qubit
+NewC.adjacent,VolIC,14,14,Classical.choice Quot.sound propext,,Binomial tails in cloning memory bounds
+NewC.memoryTail,VolIC,34,17,Classical.choice Quot.sound propext,,Binomial tails in cloning memory bounds
+NewC.intensityRow,VolIC,51,27,Classical.choice propext,,"Amplitudes, intensities and symmetric products"
+NewC.intensityFrob,VolIC,63,32,Classical.choice propext,,"Amplitudes, intensities and symmetric products"
+NewC.intensityEqualNorm,VolIC,76,37,Classical.choice Quot.sound propext,,"Amplitudes, intensities and symmetric products"
+NewC.valuePlus,VolIC,98,57,Classical.choice Quot.sound propext,,Factorial ratios in Poisson amplification
+NewC.valueScale,VolIC,106,59,propext,,Factorial ratios in Poisson amplification
+NewC.valueTimes,VolIC,113,62,Classical.choice Quot.sound propext,,Factorial ratios in Poisson amplification
+NewC.valueRising,VolIC,127,72,Classical.choice Quot.sound propext,,Factorial ratios in Poisson amplification
+NewC.blockChecks,VolIC,154,96,none,,Factorial ratios in Poisson amplification
+NewC.blockRatio,VolIC,158,100,Classical.choice Quot.sound propext,,Factorial ratios in Poisson amplification
+NewC.monotoneBlock,VolIC,166,105,Classical.choice Quot.sound propext,,Factorial ratios in Poisson amplification
+NewC.doublingEndpoints,VolIC,182,109,none,,Factorial ratios in Poisson amplification
+NewC.chordFactor,VolIC,189,116,Classical.choice Quot.sound propext,,Cubic inequalities for qubit transitions
+NewC.chordBound,VolIC,201,120,Classical.choice Quot.sound propext,,Cubic inequalities for qubit transitions
+NewC.thresholdRound,VolIC,210,123,none,,Cubic inequalities for qubit transitions
+NewC.nonnegativeSquare,VolIC,215,128,Classical.choice Quot.sound propext,BatchB.sqNonneg,A six-edge bound for mixed preparations
+NewC.oneTriangle,VolIC,221,130,Classical.choice Quot.sound propext,,A six-edge bound for mixed preparations
+NewC.allTriangles,VolIC,230,133,Classical.choice Quot.sound propext,,A six-edge bound for mixed preparations
+NewC.trianglesTight,VolIC,238,137,none,,A six-edge bound for mixed preparations
+NewC.scoreConstant,VolIC,241,140,Classical.choice Quot.sound propext,,A six-edge bound for mixed preparations
+NewC.effectBounds,VolIC,246,145,none,,A six-edge bound for mixed preparations
+NewC.switchRoots,VolIC,257,156,none,,Integer witnesses for spectral transitions
+NewC.switchSigns,VolIC,268,167,none,,Integer witnesses for spectral transitions
+NewC.cubicStrict,VolIC,274,171,Classical.choice Quot.sound propext,,Integer witnesses for spectral transitions
+NewC.qOneEliminated,VolIC,283,174,Classical.choice Quot.sound propext,,Integer witnesses for spectral transitions
+NewC.sixWitness,VolIC,286,177,none,,Integer witnesses for spectral transitions
+NewC.greedyAttains,VolIC,306,197,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.greedyComparison,VolIC,316,200,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.greedyMaximum,VolIC,330,203,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.firstSwitch,VolIC,335,207,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.clippedMonotone,VolIC,345,217,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.levelStrict,VolIC,351,220,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.levelBracket,VolIC,356,223,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.interpolateMin,VolIC,372,226,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.interpolateClipped,VolIC,384,229,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.interpolateLevel,VolIC,393,233,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.waterLevel,VolIC,403,237,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.sameCurve,VolIC,438,243,Classical.choice propext,,Reciprocal weights and prediction
+NewC.sharedPrediction,VolIC,459,251,Classical.choice propext,,Reciprocal weights and prediction
+NewC.balancedPrediction,VolIC,467,254,Classical.choice Quot.sound propext,,Reciprocal weights and prediction
+NewC.hMonotone,VolIC,488,262,Classical.choice Quot.sound propext,,Rank recurrences and Poisson limits
+NewC.rankStep,VolIC,496,267,Classical.choice Quot.sound propext,,Rank recurrences and Poisson limits
+NewC.rankOne,VolIC,515,272,Classical.choice Quot.sound propext,,Rank recurrences and Poisson limits
+NewC.separatedSquare,VolIC,523,277,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.strictWinner,VolIC,545,283,Classical.choice Quot.sound propext,,Ordered weights and delayed measurements
+NewC.totalWeighted,VolIC,580,287,propext,,Binomial tails in cloning memory bounds
+NewC.totalMonotone,VolIC,588,290,propext,,Binomial tails in cloning memory bounds
+NewC.pairCS,VolIC,596,293,Classical.choice Quot.sound propext,,Binomial tails in cloning memory bounds
+NewC.finiteCS,VolIC,604,295,Classical.choice Quot.sound propext,,Binomial tails in cloning memory bounds
+NewC.extremaPower,VolIC,615,299,Classical.choice Quot.sound propext,,"Amplitudes, intensities and symmetric products"
+NewC.amplitudeIntensity,VolIC,629,303,Classical.choice Quot.sound propext,,"Amplitudes, intensities and symmetric products"
+NewC.tailEnergy,VolIC,638,306,Classical.choice Quot.sound propext,,Binomial tails in cloning memory bounds
+NewC.clippedBounds,VolIC,648,311,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.levelBounds,VolIC,656,314,Classical.choice Quot.sound propext,,Logarithmic caps on measurement error
+NewC.rankOneFormula,VolIC,663,317,Classical.choice Quot.sound propext,,Rank recurrences and Poisson limits
+NewD.agreeShift,VolIID,10,10,Quot.sound propext,,Reversible corrections to repeated reports
+NewD.commonConverter,VolIID,23,14,Quot.sound propext,,Reversible corrections to repeated reports
+NewD.repeatedMass,VolIID,45,21,propext,,Reversible corrections to repeated reports
+NewD.repeatedRegret,VolIID,49,24,Classical.choice Quot.sound propext,,Reversible corrections to repeated reports
+NewD.pairMonotone,VolIID,66,35,none,,Compulsory review and abstention
+NewD.reviewerOptima,VolIID,81,45,Classical.choice Quot.sound propext,,Compulsory review and abstention
+NewD.strongReversal,VolIID,122,55,Classical.choice Quot.sound propext,,Compulsory review and abstention
+NewD.branch,VolIID,152,67,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.sameTwo,VolIID,156,70,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.rangeThree,VolIID,162,74,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.fourBound,VolIID,168,79,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.fiveFourths,VolIID,179,88,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.optimalRow,VolIID,204,108,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.optimalPolicy,VolIID,219,112,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.swapCoins,VolIID,229,116,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.fixedChoices,VolIID,234,119,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.gridWitness,VolIID,252,133,Classical.choice propext,,Adaptive coin schedules
+NewD.leafExpansion,VolIID,278,159,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.splitIntegral,VolIID,287,164,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.flipIntegral,VolIID,295,167,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.momentFormula,VolIID,305,170,Classical.choice Quot.sound propext,,Adaptive coin schedules
+NewD.pureLeaf,VolIID,314,174,none,,Adaptive coin schedules
+NewD.chartReplay,VolIID,341,200,none,,Answer-key sensitivity in fictional records
+NewD.penalty,VolIID,351,210,Classical.choice Quot.sound propext,,Answer-key sensitivity in fictional records
+NewD.repairing,VolIID,357,216,Classical.choice Quot.sound propext,,Answer-key sensitivity in fictional records
+NewD.pairSlack,VolIID,360,219,Classical.choice Quot.sound propext,,Clipping and a six-column obstruction
+NewD.allFull,VolIID,365,224,propext,,Clipping and a six-column obstruction
+NewD.weights,VolIID,375,231,Classical.choice Quot.sound propext,,Clipping and a six-column obstruction
+NewD.clipped,VolIID,380,236,Classical.choice Quot.sound propext,,Clipping and a six-column obstruction
+NewD.stableRow,VolIID,386,240,Classical.choice Quot.sound propext,,Clipping and a six-column obstruction
+NewD.stableFromClipping,VolIID,395,247,Classical.choice Quot.sound propext,,Clipping and a six-column obstruction
+NewD.candidateOrder,VolIID,414,256,Classical.choice Quot.sound propext,,Rational candidates in phase retrieval
+NewD.rayEquation,VolIID,434,264,Classical.choice Quot.sound propext,,Rational candidates in phase retrieval
+NewD.uniqueRay,VolIID,451,267,Classical.choice Quot.sound propext,,Rational candidates in phase retrieval
+NewD.nonnegativeSquare,VolIID,463,272,Classical.choice Quot.sound propext,BatchB.sqNonneg,Two-qubit retrieval and the disk bound
+NewD.diskGap,VolIID,469,274,Classical.choice Quot.sound propext,,Two-qubit retrieval and the disk bound
+NewD.disk,VolIID,482,278,Classical.choice Quot.sound propext,,Two-qubit retrieval and the disk bound
+NewD.diskAttained,VolIID,493,283,Classical.choice Quot.sound propext,,Two-qubit retrieval and the disk bound
+NewD.cauchy,VolIID,503,287,Classical.choice Quot.sound propext,,Two-qubit retrieval and the disk bound
+NewD.factSucc,VolIID,521,299,none,,Pascal coefficients in singlet recovery
+NewD.factPos,VolIID,523,301,none,,Pascal coefficients in singlet recovery
+NewD.combFact,VolIID,528,303,Classical.choice Quot.sound propext,,Pascal coefficients in singlet recovery
+NewD.stopRatio,VolIID,548,306,Classical.choice Quot.sound propext,,Pascal coefficients in singlet recovery
+NewD.seriesShift,VolIID,567,317,Classical.choice Quot.sound propext,,Pascal coefficients in singlet recovery
+NewD.pairExpansion,VolIID,582,325,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.symmetricPerm,VolIID,590,331,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.oneSide,VolIID,608,334,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.transfer,VolIID,625,340,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.equalMassMaximum,VolIID,639,344,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.fallStep,VolIID,682,352,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.collisionFormula,VolIID,697,354,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.collisionMaximum,VolIID,716,357,Classical.choice Quot.sound propext,,Support size and collision probability
+NewD.elevenExample,VolIID,721,360,none,,Support size and collision probability
+NewD.availability,VolIID,726,365,Classical.choice Quot.sound propext,,Identification from paired observations
+NewD.uniqueRecovery,VolIID,763,371,Classical.choice Quot.sound propext,,Identification from paired observations
+NewD.visibility,VolIID,773,377,Classical.choice Quot.sound propext,,Identification from paired observations
+NewD.signFloor,VolIID,794,383,Classical.choice Quot.sound propext,,Identification from paired observations
+NewD.twoAvailabilities,VolIID,799,386,Classical.choice propext,,Identification from paired observations
+NewE.noOddWalk,VolIIE,12,12,Classical.choice Quot.sound propext,,Odd walks and trace cancellation
+NewE.nonzeroWalk,VolIIE,48,21,Classical.choice Quot.sound propext,,Odd walks and trace cancellation
+NewE.traceCancellation,VolIIE,61,25,Classical.choice Quot.sound propext,,Odd walks and trace cancellation
+NewE.isumAdd,VolIIE,79,34,Classical.choice Quot.sound propext,,Moments from unpaired counts and scores
+NewE.isumMul,VolIIE,87,37,Classical.choice Quot.sound propext,,Moments from unpaired counts and scores
+NewE.offFormula,VolIIE,98,43,Classical.choice Quot.sound propext,,Moments from unpaired counts and scores
+NewE.pairings,VolIIE,112,46,Classical.choice Quot.sound propext,,Moments from unpaired counts and scores
+NewE.varianceBound,VolIIE,121,51,Classical.choice Quot.sound propext,,Moments from unpaired counts and scores
+NewE.totAdd,VolIIE,134,59,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.totScale,VolIIE,142,62,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.totNat,VolIIE,150,65,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.square,VolIIE,161,68,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.scoreExpansion,VolIIE,189,90,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.zeroLoss,VolIIE,196,93,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.siteRigidity,VolIIE,204,96,Classical.choice Quot.sound propext,,Rigidity of scaled Kraus entries
+NewE.totSub,VolIIE,219,104,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.totConst,VolIIE,227,107,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.shortForced,VolIIE,236,110,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.wordPoint,VolIIE,256,119,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.wordMean,VolIIE,263,122,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.pathPoint,VolIIE,280,134,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.totEq,VolIIE,288,137,Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.matchingPath,VolIIE,293,140,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.oneSwitch,VolIIE,319,146,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.repeatId,VolIIE,334,158,Classical.choice Quot.sound propext,,Feedback on finite records
+NewE.noiseId,VolIIE,340,162,Classical.choice Quot.sound propext,,Feedback on finite records
+NewE.feedback,VolIIE,347,165,Classical.choice Quot.sound propext,,Feedback on finite records
+NewE.debias,VolIIE,369,173,Classical.choice Quot.sound propext,,Averaging a two-block correction
+NewE.safeCorrection,VolIIE,389,180,Classical.choice Quot.sound propext,,Averaging a two-block correction
+NewE.shiftGaps,VolIIE,415,199,Classical.choice Quot.sound propext,,Shifted Vandermonde products
+NewE.shiftVand,VolIIE,425,202,Classical.choice Quot.sound propext,,Shifted Vandermonde products
+NewE.factorialProduct,VolIIE,438,209,Classical.choice Quot.sound propext,,Shifted Vandermonde products
+NewE.shiftFactorial,VolIIE,447,213,Classical.choice Quot.sound propext,,Shifted Vandermonde products
+NewE.hookRatio,VolIIE,455,216,Classical.choice Quot.sound propext,,Shifted Vandermonde products
+NewE.binomUpper,VolIIE,462,221,Classical.choice Quot.sound propext,,Degree constraints for delayed tests
+NewE.lowExclude,VolIIE,467,224,Classical.choice Quot.sound propext,,Degree constraints for delayed tests
+NewE.improvedUpper,VolIIE,484,228,Classical.choice Quot.sound propext,,Degree constraints for delayed tests
+NewE.edgeMass,VolIIE,502,231,Classical.choice Quot.sound propext,,Degree constraints for delayed tests
+NewE.bitExists,VolIIE,523,237,propext,,Cancellation in polynomial frames
+NewE.bitUnique,VolIIE,533,239,Classical.choice Quot.sound propext,,Cancellation in polynomial frames
+NewE.symmetricBits,VolIIE,540,241,Classical.choice Quot.sound propext,,Cancellation in polynomial frames
+NewE.cancelTerms,VolIIE,567,246,Classical.choice Quot.sound propext,,Cancellation in polynomial frames
+NewE.thirdConstraint,VolIIE,587,251,Classical.choice Quot.sound propext,,Integer witnesses for projected bearings
+NewE.noTransversal,VolIIE,606,256,Classical.choice Quot.sound propext,,Integer witnesses for projected bearings
+NewE.balancePlus,VolIIE,627,265,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.balanceMinus,VolIIE,633,269,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.balanceScale,VolIIE,639,273,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.prefixClosed,VolIIE,651,283,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.oneClosed,VolIIE,679,289,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.secondBlock,VolIIE,687,295,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.recoverMeans,VolIIE,703,300,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.recoverPair,VolIIE,730,304,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.allPathsIff,VolIIE,765,309,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.matchingIff,VolIIE,783,318,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewE.lotteryIff,VolIIE,801,328,Classical.choice Quot.sound propext,,One-switch tests for Bernoulli mixtures
+NewF.abel,VolIIF,9,9,Classical.choice Quot.sound propext,,Column differences for spin channels
+NewF.massLower,VolIIF,18,13,Classical.choice Quot.sound propext,,Column differences for spin channels
+NewF.sectorOrder,VolIIF,33,17,Classical.choice Quot.sound propext,,Column differences for spin channels
+NewF.sectorCut,VolIIF,69,25,Classical.choice Quot.sound propext,,Column differences for spin channels
+NewF.tangent21,VolIIF,79,30,Classical.choice Quot.sound propext,,Column differences for spin channels
+NewF.adj22,VolIIF,92,37,Classical.choice Quot.sound propext,,Cut indices in amplification
+NewF.peak22,VolIIF,107,43,Classical.choice Quot.sound propext,,Cut indices in amplification
+NewF.split22,VolIIF,136,48,Classical.choice Quot.sound propext,,Cut indices in amplification
+NewF.sqNonneg,VolIIF,152,56,Classical.choice Quot.sound propext,BatchB.sqNonneg,Normalizing quadrature weights
+NewF.square23,VolIIF,157,58,Classical.choice Quot.sound propext,,Normalizing quadrature weights
+NewF.optimum23,VolIIF,163,62,Classical.choice Quot.sound propext,,Normalizing quadrature weights
+NewF.attain23,VolIIF,176,66,Classical.choice Quot.sound propext,,Normalizing quadrature weights
+NewF.lagrange,VolIIF,226,107,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.cs,VolIIF,231,110,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.monotone,VolIIF,244,113,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.exchange,VolIIF,249,116,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.contraction,VolIIF,269,125,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.path24,VolIIF,293,135,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.cycle24,VolIIF,306,141,Classical.choice Quot.sound propext,,Cycle sums for a hidden permutation
+NewF.grouped25,VolIIF,316,144,Classical.choice Quot.sound propext,,Norm caps for a delayed decision
+NewF.minority25,VolIIF,326,148,Classical.choice Quot.sound propext,,Norm caps for a delayed decision
+NewF.factPos,VolIIF,357,163,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.above,VolIIF,362,165,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.diag,VolIIF,372,167,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.factChoose,VolIIF,377,169,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.nested,VolIIF,399,172,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.alternating,VolIIF,422,180,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.gapWeights,VolIIF,432,183,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.fullRings,VolIIF,449,191,Classical.choice Quot.sound propext,,Ring counts in optical storage
+NewF.finalRing,VolIIF,454,193,Classical.choice Quot.sound propext,,Ring counts in optical storage
+NewF.cutoff,VolIIF,463,199,Classical.choice Quot.sound propext,,Ring counts in optical storage
+NewF.rank27,VolIIF,476,202,Classical.choice Quot.sound propext,,Ring counts in optical storage
+NewF.pearsonPoint,VolIIF,483,207,Classical.choice Quot.sound propext,,Opposite density perturbations
+NewF.pearson28,VolIIF,513,213,Classical.choice Quot.sound propext,,Opposite density perturbations
+NewF.pair29,VolIIF,552,243,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.stepNorm,VolIIF,557,245,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.wordNorm,VolIIF,573,247,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.oddNonsquare,VolIIF,578,249,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.divSq,VolIIF,592,251,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.oddRelation,VolIIF,607,256,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.sameSign,VolIIF,625,259,Classical.choice Quot.sound propext,,Quaternion words and sign constraints
+NewF.starZero,VolIIF,642,267,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.starLeft,VolIIF,643,269,propext,,Occupation counts and delayed tests
+NewF.pascal,VolIIF,645,271,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.hockey,VolIIF,651,274,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.sumShift,VolIIF,656,276,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.sumAdd,VolIIF,665,279,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.convZero,VolIIF,674,285,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.convStep,VolIIF,682,287,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.vandermonde,VolIIF,689,290,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.totalMass30,VolIIF,698,292,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.ordered30,VolIIF,705,295,Classical.choice Quot.sound propext,,Occupation counts and delayed tests
+NewF.clear26,VolIIF,716,302,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.invariant26,VolIIF,724,305,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.under26,VolIIF,740,309,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.next26,VolIIF,751,313,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+NewF.laguerreTail26,VolIIF,767,318,Classical.choice Quot.sound propext,,Laguerre recurrences and photon counts
+Sensitivity.perEdit,Sensitivity,7,7,Classical.choice Quot.sound propext,,
+Sensitivity.envelope,Sensitivity,25,11,Classical.choice Quot.sound propext,,
+Sensitivity.weightAtWitness,Sensitivity,40,16,Classical.choice Quot.sound propext,,
+Sensitivity.editSum,Sensitivity,45,19,Classical.choice Quot.sound propext,,
+Sensitivity.jointBound,Sensitivity,63,29,Classical.choice Quot.sound propext,,
+Sensitivity.witnessEquality,Sensitivity,76,36,Classical.choice Quot.sound propext,,
+Sensitivity.minimumEdits,Sensitivity,83,40,Classical.choice Quot.sound propext,,
+Poisson.valuePlus,Poisson,19,19,Classical.choice Quot.sound propext,,
+Poisson.valueScale,Poisson,27,21,propext,,
+Poisson.valueTimes,Poisson,34,24,Classical.choice Quot.sound propext,,
+Poisson.valueRising,Poisson,48,34,Classical.choice Quot.sound propext,,
+Poisson.blockChecks,Poisson,75,58,none,,
+Poisson.blockRatio,Poisson,79,62,Classical.choice Quot.sound propext,,
+Poisson.monotoneBlock,Poisson,87,67,Classical.choice Quot.sound propext,,
+Poisson.doublingEndpoints,Poisson,103,71,none,NewC.doublingEndpoints,
+Poisson.sharperUpper,Poisson,106,74,none,,
+Tree.leafLaw,Tree,22,22,Classical.choice Quot.sound propext,,
+Tree.chordIdentity,Tree,35,27,Classical.choice Quot.sound propext,NewB.chordIdentity,
+Tree.extreme,Tree,42,30,Classical.choice Quot.sound propext,NewB.extreme,
+Tree.chord,Tree,49,33,Classical.choice Quot.sound propext,,
+Tree.strictChord,Tree,65,36,Classical.choice Quot.sound propext,,
+Chord.chordFactor,Chord,8,8,Classical.choice Quot.sound propext,,
+Chord.chordBound,Chord,20,12,Classical.choice Quot.sound propext,,
+Chord.thresholdRound,Chord,29,15,none,NewC.thresholdRound,
+Intervals.covered,Intervals,135,135,Classical.choice Quot.sound propext,,
+Intervals.allLowerIndices,Intervals,153,139,none,,
+Intervals.allLeafIntervals,Intervals,157,143,none,,
+Intervals.allUpperIndices,Intervals,160,146,none,,
+Intervals.allUpperBounds,Intervals,169,155,none,,
+Intervals.upperBoundAt,Intervals,171,157,Quot.sound propext,,
+Intervals.allLowerCovers,Intervals,175,160,Classical.choice Quot.sound propext,,
+Words.sqNonneg,Words,3,3,Classical.choice Quot.sound propext,BatchB.sqNonneg,
+Words.pair29,Words,29,26,Classical.choice Quot.sound propext,NewF.pair29,
+Words.stepNorm,Words,34,28,Classical.choice Quot.sound propext,,
+Words.wordNorm,Words,50,30,Classical.choice Quot.sound propext,,
+Words.oddNonsquare,Words,55,32,Classical.choice Quot.sound propext,NewF.oddNonsquare,
+Words.divSq,Words,69,34,Classical.choice Quot.sound propext,NewF.divSq,
+Words.oddRelation,Words,84,39,Classical.choice Quot.sound propext,,
+Words.sameSign,Words,102,42,Classical.choice Quot.sound propext,,
+Tails.adjacent,Tails,13,13,Classical.choice Quot.sound propext,,
+Tails.memoryTail,Tails,33,16,Classical.choice Quot.sound propext,,
+Tails.intensityRow,Tails,50,26,Classical.choice propext,,
+Tails.intensityFrob,Tails,62,31,Classical.choice propext,,
+Tails.nonnegativeSquare,Tails,75,36,Classical.choice Quot.sound propext,BatchB.sqNonneg,
+Tails.totalWeighted,Tails,81,38,propext,,
+Tails.totalMonotone,Tails,89,41,propext,,
+Tails.pairCS,Tails,97,44,Classical.choice Quot.sound propext,,
+Tails.finiteCS,Tails,105,46,Classical.choice Quot.sound propext,,
+Tails.tailEnergy,Tails,114,48,Classical.choice Quot.sound propext,,
+Direction.exponentialPartialSum,Direction,5,5,none,,
+Direction.margin,Direction,7,8,none,,
+Direction.forced,Direction,9,10,Classical.choice Quot.sound propext,,
+Switch.switchRoots,Switch,12,12,none,,
+Switch.switchSigns,Switch,23,23,none,,
+Switch.cubicStrict,Switch,29,27,Classical.choice Quot.sound propext,,
+Switch.qOneEliminated,Switch,38,30,Classical.choice Quot.sound propext,NewC.qOneEliminated,
+Switch.sixWitness,Switch,41,33,none,,
+Moments.tilted,Moments,9,9,Classical.choice Quot.sound propext,,
+Moments.repairFormula,Moments,23,17,Classical.choice Quot.sound propext,NewB.repairFormula,
+Moments.exactPower,Moments,32,20,Classical.choice Quot.sound propext,,
+Moments.repairPositive,Moments,47,24,Quot.sound propext,,
+Moments.dotCongr,Moments,60,34,Classical.choice Quot.sound propext,,
+Moments.dotZero,Moments,66,37,Classical.choice Quot.sound propext,,
+Moments.crossDot,Moments,73,40,Classical.choice Quot.sound propext,,
+Moments.missingDirection,Moments,82,43,Classical.choice Quot.sound propext,,
+Moments.sqPositive,Moments,126,46,Classical.choice Quot.sound propext,NewB.sqPositive,
+Moments.normPositive,Moments,134,48,Classical.choice Quot.sound propext,,
+Moments.gramObstruction,Moments,150,54,Classical.choice Quot.sound propext,,
+AmortizedDevelopmentalCompilation.thm_d1_three_regime_habit_hesitation_coast,Compilation,14,14,Classical.choice Quot.sound propext,,
+AmortizedDevelopmentalCompilation.thm_d2_endogenous_critical_period_and_back_to_front,Compilation,49,32,Classical.choice Quot.sound propext,,
+AmortizedDevelopmentalCompilation.thm_d3_strategic_substitutes_derives_dyadic_recoil,Compilation,98,47,Classical.choice Quot.sound propext,,
+AmortizedDevelopmentalCompilation.thm_d4_bidirectional_grounding_geometric_decay,Compilation,113,54,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_two_stage_cauchy_schwarz_defect,Development,5,5,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_two_stage_quadratic_bound,Development,14,10,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.sum_range_pos_of_pos,Development,22,14,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_m_stage_quadratic_bottleneck,Development,31,17,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_optimal_maturation_decomposition,Development,92,22,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_optimal_maturation_global_max,Development,100,27,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_elasticity_halving_and_50_50_ceiling,Development,116,32,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper1_power_law_benchmark_ratios,Development,146,42,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper2_dyadic_recoil_closed_form,Development,158,52,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper2_dyadic_recoil_exact_levels,Development,167,55,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.neg_half_pow_sq,Development,175,61,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper2_dyadic_quadratic_regret_4_inv_L,Development,179,63,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper2_marginal_step_criterion,Development,189,69,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper2_optimal_depth_trapped_in_2_to_4,Development,195,73,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper3_uninsulated_crosstalk_concentration,Development,210,83,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper3_insulated_zero_child_interference,Development,246,88,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper3_insulated_interior_optimum,Development,256,97,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper3_low_novelty_corner_100_0,Development,307,109,Classical.choice Quot.sound propext,,
+DevelopmentalCriticalPeriods.paper3_back_to_front_dominates_uniform,Development,324,115,Classical.choice Quot.sound propext,,
+CoreDyadicProofs.recoil_num_closed_form,Dyadic,15,15,Classical.choice Quot.sound propext,,
+CoreDyadicProofs.alt_sign_pm_one,Dyadic,23,18,propext,,
+CoreDyadicProofs.recoil_residual_sq_one,Dyadic,34,20,Classical.choice Quot.sound propext,,
+CoreDyadicProofs.recoil_exact_first_four_levels,Dyadic,44,23,none,,
+CoreDyadicProofs.optimal_depth_band_2_to_4,Dyadic,54,32,none,,
+DualScaleEmotionTokenizer.thm1_dual_scale_pythagorean_loss,DualScale,5,5,Classical.choice Quot.sound propext,,
+DualScaleEmotionTokenizer.thm2_unverified_imagination_misalignment_inflation,DualScale,25,12,Classical.choice Quot.sound propext,,
+DualScaleEmotionTokenizer.thm3_dual_reality_loss_difference_isolates_true_advantage,DualScale,37,19,Classical.choice Quot.sound propext,,
+DualScaleEmotionTokenizer.thm4_optimal_tokenizer_scales_with_model_budget,DualScale,52,33,Classical.choice Quot.sound propext,,
+PessimisticLCBTokenCompiler.darts_internal_confidence_minimax_floor,Knapsack,5,5,Classical.choice Quot.sound propext,,
+PessimisticLCBTokenCompiler.pessimistic_lcb_knapsack_safety_and_support_localization,Knapsack,23,12,Classical.choice Quot.sound propext,,
+PessimisticLCBTokenCompiler.finset_range_cauchy_schwarz,Knapsack,73,25,Classical.choice Quot.sound propext,,
+PessimisticLCBTokenCompiler.simplex_sparse_bernstein_sqrt_K_regret,Knapsack,117,30,Classical.choice Quot.sound propext,,
+QuantumMatrices.Mat.allFinGo_sound,QuantumMatrices,69,69,propext,,
+QuantumMatrices.Mat.matEq_sound,QuantumMatrices,84,75,propext,,
+QuantumMatrices.chiralityS_hermitian,QuantumMatrices,126,113,Classical.choice Quot.sound propext,,
+QuantumMatrices.chiralityS_cubic,QuantumMatrices,129,115,Classical.choice Quot.sound propext,,
+QuantumMatrices.chiralityS_trace_sq,QuantumMatrices,133,118,Classical.choice Quot.sound propext,,
+QuantumMatrices.chiralityS_pt_hermitian,QuantumMatrices,137,121,Classical.choice Quot.sound propext,,
+QuantumMatrices.chiralityS_pt_cubic,QuantumMatrices,151,124,Classical.choice Quot.sound propext,,
+QuantumMatrices.chiralityS_product_readout,QuantumMatrices,173,129,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_xxx,QuantumMatrices,187,142,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_yyy,QuantumMatrices,188,144,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_zzz,QuantumMatrices,189,146,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_xxy,QuantumMatrices,194,151,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_xxz,QuantumMatrices,195,153,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_yyx,QuantumMatrices,196,155,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_yyz,QuantumMatrices,197,157,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_zzx,QuantumMatrices,198,159,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_zzy,QuantumMatrices,199,161,Classical.choice Quot.sound propext,,
+QuantumMatrices.condK_monomial_xyz,QuantumMatrices,207,169,Classical.choice Quot.sound propext,,
+QuantumMatrices.starA_sq,QuantumMatrices,215,177,Classical.choice Quot.sound propext,,
+QuantumMatrices.starB_sq,QuantumMatrices,216,179,Classical.choice Quot.sound propext,,
+QuantumMatrices.starG_sq,QuantumMatrices,217,181,Classical.choice Quot.sound propext,,
+QuantumMatrices.starA_B_anticomm,QuantumMatrices,219,183,Classical.choice Quot.sound propext,,
+QuantumMatrices.starG_A_anticomm,QuantumMatrices,223,186,Classical.choice Quot.sound propext,,
+QuantumMatrices.starG_B_anticomm,QuantumMatrices,227,189,Classical.choice Quot.sound propext,,
+QuantumMatrices.starG_A_commutator,QuantumMatrices,231,192,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_n3_inner_conj_AA,QuantumMatrices,237,197,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_n3_inner_conj_GG,QuantumMatrices,241,200,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_n3_inner_conj_AG,QuantumMatrices,245,203,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_n3_outer_conj_exact_reveal,QuantumMatrices,250,207,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_n4_cone_frequency_lock,QuantumMatrices,256,212,propext,,
+QuantumMatrices.two_qubit_bell_width_pos_det,QuantumMatrices,260,215,Classical.choice Quot.sound propext,,
+QuantumMatrices.two_qubit_bell_width_neg_det,QuantumMatrices,268,222,Classical.choice Quot.sound propext,,
+QuantumMatrices.sq_nonneg,QuantumMatrices,276,229,Classical.choice Quot.sound propext,BatchB.sqNonneg,
+QuantumMatrices.star_pi_over_8_core_identity,QuantumMatrices,284,231,Classical.choice Quot.sound propext,,
+QuantumMatrices.star_pi_over_8_core_nonneg,QuantumMatrices,290,236,Classical.choice Quot.sound propext,,
+QuantumMatrices.fourier_sin_telescoping_step,QuantumMatrices,298,240,Classical.choice Quot.sound propext,,
+QuantumMatrices.listSum_map_const_mul,QuantumMatrices,306,247,propext,,
+QuantumMatrices.listSum_add_map,QuantumMatrices,312,250,Classical.choice Quot.sound propext,,
+QuantumMatrices.double_sum_prod_eq_sq,QuantumMatrices,318,253,propext,,
+QuantumMatrices.fourier_cos_kernel_nonneg,QuantumMatrices,330,256,Classical.choice Quot.sound propext,,
+QuantumMatrices.cauchy_binet_amgm,QuantumMatrices,355,261,Classical.choice Quot.sound propext,,
+QuantumMatrices.L1_block_step_horizontal,QuantumMatrices,360,264,Classical.choice Quot.sound propext,,
+QuantumMatrices.L1_block_step_vertical,QuantumMatrices,389,269,Classical.choice Quot.sound propext,,
+QuantumMatrices.suffixSum_flipBit,QuantumMatrices,408,287,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c20_binary_agreement_identity,DecisionAlgebra,15,15,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c20_multiclass_precision_shift,DecisionAlgebra,24,23,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c21_c27_binary_trio_two_for_one,DecisionAlgebra,29,27,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c21_trio_kernel_structure,DecisionAlgebra,36,33,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c31_c32_silent_zero_error_ratio,DecisionAlgebra,44,40,Classical.choice Quot.sound propext,,
+DecisionAlgebra.c31_frontier_marginal_slopes,DecisionAlgebra,48,43,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d122b_singleton_threshold_iff,DecisionAlgebra,55,49,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d111_four_vs_five_class_boundary,DecisionAlgebra,63,53,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d127_interior_mixture_beats_all_vertices,DecisionAlgebra,68,57,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d274_d275_occupancy_likelihood_invariance,DecisionAlgebra,77,65,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d139_prefix_mean_logprob_bound,DecisionAlgebra,83,70,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d173_bicycle_lp_dual_certificate,DecisionAlgebra,96,78,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d305_hausdorff_moment_endpoints,DecisionAlgebra,103,84,Classical.choice Quot.sound propext,,
+DecisionAlgebra.d62_poset_comparison_doubling,DecisionAlgebra,109,89,Classical.choice Quot.sound propext,,
+DecisionAlgebra.moment_parabola_gap,DecisionAlgebra,119,93,Classical.choice Quot.sound propext,,
+DecisionAlgebra.seventh_moment_at_gauss,DecisionAlgebra,123,97,Classical.choice Quot.sound propext,,
+DecisionAlgebra.predictive_bounds_from_localizers,DecisionAlgebra,129,101,Classical.choice Quot.sound propext,,
+DecisionAlgebra.singleton_margin_from_bin_bound,DecisionAlgebra,142,108,Classical.choice Quot.sound propext,,
+DecisionAlgebra.distinct_efforts_neutral,DecisionAlgebra,148,113,Classical.choice Quot.sound propext,,
+DecisionAlgebra.mixed_prefix_margins,DecisionAlgebra,151,116,Classical.choice Quot.sound propext,,
+DecisionAlgebra.four_item_fault_example,DecisionAlgebra,155,120,Classical.choice Quot.sound propext,,
+DecisionAlgebra.extremal_prefix_certificate,DecisionAlgebra,158,123,Classical.choice Quot.sound propext,,
+DecisionAlgebra.two_prefix_crossing_necessary,DecisionAlgebra,163,129,Classical.choice Quot.sound propext,,
+DecisionAlgebra.two_prefix_crossing_sufficient,DecisionAlgebra,171,133,Classical.choice Quot.sound propext,,
+DecisionAlgebra.two_linear_factor_parameters,DecisionAlgebra,178,138,Classical.choice Quot.sound propext,,
+DecisionAlgebra.binary_pooled_diagonal,DecisionAlgebra,187,141,Classical.choice Quot.sound propext,,
+DecisionAlgebra.nonuniform_two_visit_moments,DecisionAlgebra,190,145,Classical.choice Quot.sound propext,,
+TwoGraphs.constSum,TwoGraphs,63,63,Classical.choice Quot.sound propext,,
+TwoGraphs.splitSum,TwoGraphs,69,65,Classical.choice Quot.sound propext,,
+TwoGraphs.factor,TwoGraphs,76,68,propext,,
+TwoGraphs.swap,TwoGraphs,83,71,Classical.choice Quot.sound propext,,
+TwoGraphs.sumMono,TwoGraphs,91,74,none,,
+TwoGraphs.singleton,TwoGraphs,96,77,Classical.choice Quot.sound propext,,
+TwoGraphs.sumFilter,TwoGraphs,106,80,Classical.choice Quot.sound propext,,
+TwoGraphs.gridAdd,TwoGraphs,112,83,Classical.choice Quot.sound propext,,
+TwoGraphs.gridFactor,TwoGraphs,115,86,Quot.sound propext,,
+TwoGraphs.gridConst,TwoGraphs,118,89,Classical.choice Quot.sound propext,,
+TwoGraphs.gridMono,TwoGraphs,121,92,none,,
+TwoGraphs.gridSwap,TwoGraphs,124,95,Classical.choice Quot.sound propext,,
+TwoGraphs.exchange,TwoGraphs,129,98,Classical.choice Quot.sound propext,,
+TwoGraphs.dot,TwoGraphs,136,102,Classical.choice Quot.sound propext,,
+TwoGraphs.normalized,TwoGraphs,147,105,Classical.choice Quot.sound propext,,
+TwoGraphs.undo,TwoGraphs,166,108,Classical.choice Quot.sound propext,,
+TwoGraphs.matchAt,TwoGraphs,169,111,Classical.choice Quot.sound propext,,
+TwoGraphs.pairTies,TwoGraphs,175,115,Classical.choice Quot.sound propext,,
+TwoGraphs.reflectSum,TwoGraphs,179,117,Classical.choice Quot.sound propext,,
+TwoGraphs.rootCount,TwoGraphs,195,120,Classical.choice Quot.sound propext,,
+TwoGraphs.fits,TwoGraphs,209,123,Classical.choice Quot.sound propext,,
+TwoGraphs.intersection,TwoGraphs,214,125,Classical.choice Quot.sound propext,,
+TwoGraphs.overlapBound,TwoGraphs,232,128,Classical.choice Quot.sound propext,,
+TwoGraphs.rearrange,TwoGraphs,237,131,Classical.choice Quot.sound propext,,
+TwoGraphs.aggregate,TwoGraphs,256,135,Classical.choice Quot.sound propext,,
+TwoGraphs.oneSmall,TwoGraphs,270,140,Classical.choice Quot.sound propext,,
+TwoGraphs.targetMass,TwoGraphs,282,143,Classical.choice Quot.sound propext,,
+TwoGraphs.lower,TwoGraphs,288,146,Classical.choice Quot.sound propext,,
+TwoGraphs.mixer,TwoGraphs,298,150,Classical.choice Quot.sound propext,,
+TwoGraphs.preimage,TwoGraphs,308,153,Classical.choice Quot.sound propext,,
+TwoGraphs.mixedOutput,TwoGraphs,325,157,Classical.choice Quot.sound propext,,
+TwoGraphs.retainedExact,TwoGraphs,332,161,Classical.choice Quot.sound propext,,
+TwoGraphs.retained,TwoGraphs,344,165,Classical.choice Quot.sound propext,,
+TwoGraphs.outMass,TwoGraphs,349,168,Classical.choice Quot.sound propext,,
+TwoGraphs.complement,TwoGraphs,358,174,Classical.choice Quot.sound propext,,
+TwoGraphs.eventDom,TwoGraphs,365,177,Classical.choice Quot.sound propext,,
+TwoGraphs.losses,TwoGraphs,372,180,Classical.choice Quot.sound propext,,
+TwoGraphs.upper,TwoGraphs,395,187,Classical.choice Quot.sound propext,,
+TwoGraphs.existsOptimal,TwoGraphs,400,190,Classical.choice Quot.sound propext,,
+TwoGraphs.ringGap,TwoGraphs,420,192,Classical.choice Quot.sound propext,,
+TwoGraphs.fieldRoots,TwoGraphs,431,201,Classical.choice Quot.sound propext,,
+TwoGraphs.fieldGap,TwoGraphs,455,203,Classical.choice Quot.sound propext,,
+TwoGraphs.inverse101,TwoGraphs,469,213,Classical.choice Quot.sound propext,,
+TwoGraphs.list101,TwoGraphs,470,215,Classical.choice Quot.sound propext,,
+TwoGraphs.enumeration,TwoGraphs,482,218,Classical.choice Quot.sound propext,,
+TwoGraphs.doubleCount,TwoGraphs,501,222,Classical.choice Quot.sound propext,,
+TwoGraphs.example101,TwoGraphs,508,225,Classical.choice Quot.sound propext,,
+TwoGraphs.example6,TwoGraphs,527,236,Classical.choice Quot.sound propext,,
+TwoGraphs.wzero,TwoGraphs,548,249,none,,
+TwoGraphs.wadd,TwoGraphs,554,251,Classical.choice Quot.sound propext,,
+TwoGraphs.wswap,TwoGraphs,561,254,Classical.choice Quot.sound propext,,
+TwoGraphs.planeSwap,TwoGraphs,569,257,Classical.choice Quot.sound propext,,
+TwoGraphs.planeExchange,TwoGraphs,574,260,Classical.choice Quot.sound propext,,
+TwoGraphs.wcopies,TwoGraphs,580,263,Classical.choice Quot.sound propext,,
+TwoGraphs.planeCopies,TwoGraphs,590,266,Classical.choice Quot.sound propext,,
+TwoGraphs.wscale,TwoGraphs,593,269,Classical.choice Quot.sound propext,,
+TwoGraphs.wmono,TwoGraphs,602,274,propext,,
+TwoGraphs.wstrict,TwoGraphs,607,277,Classical.choice Quot.sound propext,,
+TwoGraphs.planeMono,TwoGraphs,617,281,propext,,
+TwoGraphs.planeStrict,TwoGraphs,620,284,Classical.choice Quot.sound propext,,
+TwoGraphs.scaleMono,TwoGraphs,624,288,propext,,
+TwoGraphs.groupWeights,TwoGraphs,633,292,Classical.choice Quot.sound propext,,
+TwoGraphs.arbitraryWeights,TwoGraphs,647,296,Classical.choice Quot.sound propext,,
+ThreeTosses.branch,ThreeTosses,52,52,Classical.choice Quot.sound propext,,
+ThreeTosses.rangeThree,ThreeTosses,55,55,Classical.choice Quot.sound propext,,
+ThreeTosses.fourBound,ThreeTosses,58,58,Classical.choice Quot.sound propext,,
+ThreeTosses.splitDiff,ThreeTosses,62,62,Classical.choice Quot.sound propext,,
+ThreeTosses.flipDiff,ThreeTosses,69,65,Classical.choice Quot.sound propext,,
+ThreeTosses.expand,ThreeTosses,78,68,Classical.choice Quot.sound propext,,
+ThreeTosses.faceEq,ThreeTosses,83,73,propext,,
+ThreeTosses.mixed,ThreeTosses,86,76,Classical.choice Quot.sound propext,,
+ThreeTosses.pureGap,ThreeTosses,93,79,Quot.sound propext,,
+ThreeTosses.firstSwap,ThreeTosses,97,82,Quot.sound propext,,
+ThreeTosses.lastSwap,ThreeTosses,103,85,Quot.sound propext,,
+ThreeTosses.extendFirst,ThreeTosses,109,88,Classical.choice Quot.sound propext,,
+ThreeTosses.extendSecond,ThreeTosses,112,91,Classical.choice Quot.sound propext,,
+ThreeTosses.repeated,ThreeTosses,119,94,Classical.choice Quot.sound propext,,
+ThreeTosses.purePair,ThreeTosses,126,98,Quot.sound propext,,
+ThreeTosses.repeatBound,ThreeTosses,129,101,Classical.choice Quot.sound propext,,
+ThreeTosses.switchBound,ThreeTosses,138,104,Classical.choice Quot.sound propext,,
+ThreeTosses.rowBound,ThreeTosses,149,110,Classical.choice Quot.sound propext,,
+ThreeTosses.scale,ThreeTosses,166,114,Classical.choice Quot.sound propext,,
+ThreeTosses.policyBound,ThreeTosses,170,118,Classical.choice Quot.sound propext,,
+ThreeTosses.fixedScore,ThreeTosses,179,121,Classical.choice Quot.sound propext,,
+ThreeTosses.upper,ThreeTosses,183,124,Classical.choice Quot.sound propext,,
+ThreeTosses.gridValid,ThreeTosses,198,127,Classical.choice Quot.sound propext,,
+ThreeTosses.gridScores,ThreeTosses,204,130,none,,
+ThreeTosses.sharp,ThreeTosses,211,135,Classical.choice Quot.sound propext,,
+GaussianEstimates.choose_le_two_pow',Bounds,13,13,Classical.choice Quot.sound propext,,
+GaussianEstimates.factorial_two_mul_le,Bounds,21,15,Classical.choice Quot.sound propext,,
+GaussianEstimates.count_ratio,Bounds,31,17,Classical.choice Quot.sound propext,,
+GaussianEstimates.min_le_interp,Bounds,53,20,Classical.choice Quot.sound propext,,
+GaussianEstimates.beta_relvar_le,Bounds,71,23,Classical.choice Quot.sound propext,,
+GaussianEstimates.chernoff_algebra,Bounds,82,26,Classical.choice Quot.sound propext,,
+case09_factorial_two_mul_le,Case09Ineq,15,15,Classical.choice Quot.sound propext,GaussianEstimates.factorial_two_mul_le,
+case09_count_ratio,Case09Ineq,25,17,Classical.choice Quot.sound propext,,
+case09_min_le_interp,Case09Ineq,53,20,Classical.choice Quot.sound propext,GaussianEstimates.min_le_interp,
+case09_beta_relvar_le,Case09Ineq,71,23,Classical.choice Quot.sound propext,GaussianEstimates.beta_relvar_le,
+case09_chernoff_algebra,Case09Ineq,78,26,Classical.choice Quot.sound propext,GaussianEstimates.chernoff_algebra,
+Replacement.grouped_mass,Replacement,9,9,Classical.choice Quot.sound propext,,
+Replacement.rare_outcome,Replacement,17,13,Classical.choice Quot.sound propext,,
+Replacement.branch_dominance,Replacement,26,17,Classical.choice Quot.sound propext,,
+Replacement.square_loss,Replacement,32,21,Classical.choice Quot.sound propext,,
+Replacement.shift_average,Replacement,39,25,Classical.choice Quot.sound propext,,
+Replacement.fallback,Replacement,53,31,Classical.choice Quot.sound propext,,
+Replacement.pointwise,Replacement,63,37,Classical.choice Quot.sound propext,,
+StarRepair.low_range,StarRepair,9,9,Classical.choice Quot.sound propext,,
+StarRepair.mass_budget,StarRepair,15,12,Classical.choice Quot.sound propext,,
+StarRepair.singleton_bound,StarRepair,26,16,Classical.choice Quot.sound propext,,
+StarRepair.plateau,StarRepair,33,20,Classical.choice Quot.sound propext,,
+StarRepair.last_region,StarRepair,39,23,Classical.choice Quot.sound propext,,
+StarRepair.mean_bound,StarRepair,45,26,Classical.choice Quot.sound propext,,
+Occupancy.sig_eq,Occupancy.Basic,13,13,Classical.choice Quot.sound propext,,
+Occupancy.one_sub_sig,Occupancy.Basic,19,15,Classical.choice Quot.sound propext,,
+Occupancy.sig_pos,Occupancy.Basic,25,17,Classical.choice Quot.sound propext,,
+Occupancy.one_sub_sig_pos,Occupancy.Basic,27,19,Classical.choice Quot.sound propext,,
+Occupancy.sig_lt_one,Occupancy.Basic,29,21,Classical.choice Quot.sound propext,,
+Occupancy.sig_eq_mul_exp,Occupancy.Basic,31,23,Classical.choice Quot.sound propext,,
+Occupancy.sig_add_log,Occupancy.Basic,34,25,Classical.choice Quot.sound propext,,
+Occupancy.dot_add,Occupancy.Basic,44,30,Classical.choice Quot.sound propext,,
+Occupancy.dot_sub,Occupancy.Basic,47,32,Classical.choice Quot.sound propext,,
+Occupancy.dot_zero,Occupancy.Basic,50,34,Classical.choice Quot.sound propext,,
+Occupancy.zero_dot,Occupancy.Basic,52,36,Classical.choice Quot.sound propext,,
+Occupancy.dot_comm,Occupancy.Basic,54,38,Classical.choice Quot.sound propext,,
+Occupancy.dot_sum,Occupancy.Basic,57,40,Classical.choice Quot.sound propext,,
+Occupancy.dot_smul,Occupancy.Basic,62,43,Classical.choice Quot.sound propext,,
+Occupancy.dot_single,Occupancy.Basic,67,46,Classical.choice Quot.sound propext,,
+Occupancy.psi_def,Occupancy.Basic,112,90,Classical.choice Quot.sound propext,,
+Occupancy.psi_pos,Occupancy.Basic,114,92,Classical.choice Quot.sound propext,,
+Occupancy.psi_lt_one,Occupancy.Basic,116,94,Classical.choice Quot.sound propext,,
+Occupancy.Qmiss_pos,Occupancy.Basic,118,96,Classical.choice Quot.sound propext,,
+Occupancy.nDet_eq,Occupancy.Basic,121,98,Classical.choice Quot.sound propext,,
+Occupancy.not_Hdet_iff,Occupancy.Basic,126,100,Classical.choice Quot.sound propext,,
+Occupancy.nDet_of_not_Hdet,Occupancy.Basic,129,102,Classical.choice Quot.sound propext,,
+Occupancy.sEff_of_not_Hdet,Occupancy.Basic,134,104,Classical.choice Quot.sound propext,,
+Occupancy.Hdet_iff_one_le,Occupancy.Basic,140,106,Classical.choice Quot.sound propext,,
+Occupancy.prod_sig_eq,Occupancy.Basic,145,108,Classical.choice Quot.sound propext,,
+Occupancy.histProb_eq,Occupancy.Basic,163,113,Classical.choice Quot.sound propext,,
+Occupancy.siteLik_of_Hdet,Occupancy.Basic,167,116,Classical.choice Quot.sound propext,,
+Occupancy.siteLik_of_not_Hdet,Occupancy.Basic,172,120,Classical.choice Quot.sound propext,,
+Occupancy.siteLik_pos,Occupancy.Basic,178,123,Classical.choice Quot.sound propext,,
+Occupancy.lik_pos,Occupancy.Basic,186,125,Classical.choice Quot.sound propext,,
+Occupancy.log_siteLik,Occupancy.Basic,189,127,Classical.choice Quot.sound propext,,
+Occupancy.thm1_loglik_decomp,Occupancy.Basic,207,133,Classical.choice Quot.sound propext,,
+Occupancy.cls_eq_iff,Occupancy.Basic,234,157,Classical.choice Quot.sound propext,,
+Occupancy.Qmiss_eq_of_map_eq,Occupancy.Basic,237,159,Classical.choice Quot.sound propext,,
+Occupancy.sum_mul_of_class_sums,Occupancy.Basic,246,162,Classical.choice Quot.sound propext,,
+Occupancy.thm1_part1_suff,Occupancy.Basic,267,167,Classical.choice Quot.sound propext,,
+Occupancy.siteLik_eq_sum,Occupancy.Basic,290,180,Classical.choice Quot.sound propext,,
+Occupancy.jointSite_ratio,Occupancy.Basic,294,183,Classical.choice Quot.sound propext,,
+Occupancy.joint_all_true,Occupancy.Basic,309,188,Classical.choice Quot.sound propext,,
+Occupancy.joint_all_true_pos,Occupancy.Basic,318,193,Classical.choice Quot.sound propext,,
+Occupancy.detParam_α0,Occupancy.Basic,327,198,Classical.choice Quot.sound propext,,
+Occupancy.detParam_α,Occupancy.Basic,329,200,Classical.choice Quot.sound propext,,
+Occupancy.lin_const_zero,Occupancy.Basic,331,202,Classical.choice Quot.sound propext,,
+Occupancy.thm1_part2,Occupancy.Basic,339,205,Classical.choice Quot.sound propext,,
+Occupancy.ind_corrected,Occupancy.Basic,427,215,Classical.choice Quot.sound propext,,
+Occupancy.nDet_corrected,Occupancy.Basic,432,218,Classical.choice Quot.sound propext,,
+Occupancy.sEff_corrected,Occupancy.Basic,438,222,Classical.choice Quot.sound propext,,
+Occupancy.cor1,Occupancy.Basic,445,226,Classical.choice Quot.sound propext,,
+Occupancy.exists_dot_ne,Occupancy.Generic,11,11,Classical.choice Quot.sound propext,,
+Occupancy.exists_pos_eval_ne,Occupancy.Generic,42,14,Classical.choice Quot.sound propext,,
+Occupancy.map_eq_of_injOn,Occupancy.Generic,52,17,Classical.choice Quot.sound propext,,
+Occupancy.expPoly_eval,Occupancy.Generic,66,24,Classical.choice Quot.sound propext,,
+Occupancy.expPoly_eval_zero,Occupancy.Generic,75,27,Classical.choice Quot.sound propext,,
+Occupancy.expPoly_roots,Occupancy.Generic,79,29,Classical.choice Quot.sound propext,,
+Occupancy.expPoly_inj,Occupancy.Generic,92,31,Classical.choice Quot.sound propext,,
+Occupancy.expPoly_ne_zero,Occupancy.Generic,98,33,Classical.choice Quot.sound propext,,
+Occupancy.effLin_eq,Occupancy.Generic,110,41,Classical.choice Quot.sound propext,,
+Occupancy.card_effMS,Occupancy.Generic,114,43,Classical.choice Quot.sound propext,,
+Occupancy.prod_one_sub_sig_eq_inv,Occupancy.Generic,117,45,Classical.choice Quot.sound propext,,
+Occupancy.Qmiss_eq_inv,Occupancy.Generic,126,49,Classical.choice Quot.sound propext,,
+Occupancy.mem_allEff,Occupancy.Generic,132,54,Classical.choice Quot.sound propext,,
+Occupancy.exists_injOn_dot,Occupancy.Generic,137,56,Classical.choice Quot.sound propext,,
+Occupancy.effMS_eq_of_effLin_eq,Occupancy.Generic,151,59,Classical.choice Quot.sound propext,,
+Occupancy.exists_class_separating,Occupancy.Generic,156,62,Classical.choice Quot.sound propext,,
+Occupancy.odds_ratio_eq,Occupancy.Prop1,16,16,Classical.choice Quot.sound propext,,
+Occupancy.siteLik_congr,Occupancy.Prop1,33,23,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part2,Occupancy.Prop1,38,26,Classical.choice Quot.sound propext,,
+Occupancy.sig_strictMono,Occupancy.Prop1,90,34,Classical.choice Quot.sound propext,,
+Occupancy.sig_injective,Occupancy.Prop1,97,36,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part3_mean,Occupancy.Prop1,99,38,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part3_counterexample,Occupancy.Prop1,107,43,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part3_counterexample',Occupancy.Prop1,116,47,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part3_value_changes_iff,Occupancy.Prop1,128,51,Classical.choice Quot.sound propext,,
+Occupancy.prop1_part3_generic_change,Occupancy.Prop1,138,55,Classical.choice Quot.sound propext,,
+Occupancy.thm1_class_counts,Occupancy.Thm1,13,13,Classical.choice Quot.sound propext,,
+Occupancy.thm1_part1,Occupancy.Thm1,122,18,Classical.choice Quot.sound propext,,
+Occupancy.thm1_part1_equal,Occupancy.Thm1,162,24,Classical.choice Quot.sound propext,,
+Occupancy.map_eq_of_map_eq_of_iff,Occupancy.Thm2,9,9,Classical.choice Quot.sound propext,,
+Occupancy.C_mul_X_pow_mul_inj,Occupancy.Thm2,30,14,Classical.choice Quot.sound propext,,
+Occupancy.ParamFP.occ_α0,Occupancy.Thm2,78,36,Classical.choice Quot.sound propext,,
+Occupancy.ParamFP.occ_α,Occupancy.Thm2,79,38,Classical.choice Quot.sound propext,,
+Occupancy.ParamFP.fp_α0,Occupancy.Thm2,80,40,Classical.choice Quot.sound propext,,
+Occupancy.ParamFP.fp_α,Occupancy.Thm2,81,42,Classical.choice Quot.sound propext,,
+Occupancy.siteLikFP_eq_sum,Occupancy.Thm2,99,60,Classical.choice Quot.sound propext,,
+Occupancy.jointSiteFP_true,Occupancy.Thm2,103,63,Classical.choice Quot.sound propext,,
+Occupancy.jointSiteFP_false,Occupancy.Thm2,107,66,Classical.choice Quot.sound propext,,
+Occupancy.eq_fp,Occupancy.Thm2,111,69,Classical.choice Quot.sound propext,,
+Occupancy.histProb_pos,Occupancy.Thm2,120,75,Classical.choice Quot.sound propext,,
+Occupancy.jointSiteFP_pos,Occupancy.Thm2,124,77,Classical.choice Quot.sound propext,,
+Occupancy.siteLikFP_pos,Occupancy.Thm2,134,80,Classical.choice Quot.sound propext,,
+Occupancy.likFP_pos,Occupancy.Thm2,138,82,Classical.choice Quot.sound propext,,
+Occupancy.dot_eq_of_free,Occupancy.Thm2,143,86,Classical.choice Quot.sound propext,,
+Occupancy.cross_of_joint_prop,Occupancy.Thm2,151,89,Classical.choice Quot.sound propext,,
+Occupancy.exponent_identity,Occupancy.Thm2,188,94,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part2_free,Occupancy.Thm2,205,101,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part2_split,Occupancy.Thm2,245,109,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part2,Occupancy.Thm2,287,114,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part3_repairs,Occupancy.Thm2,299,118,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part3_constant_rates,Occupancy.Thm2,319,125,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part3_mono,Occupancy.Thm2,339,130,Classical.choice Quot.sound propext,,
+Occupancy.fp_neutral_imp_zfp_neutral,Occupancy.Thm2,347,136,Classical.choice Quot.sound propext,,
+Occupancy.count_keyMS,Occupancy.Thm2,362,146,Classical.choice Quot.sound propext,,
+Occupancy.keyMS_eq_iff,Occupancy.Thm2,372,149,Classical.choice Quot.sound propext,,
+Occupancy.siteFormula_congr,Occupancy.Thm2,388,156,Classical.choice Quot.sound propext,,
+Occupancy.likFP_eq_keyMS,Occupancy.Thm2,396,159,Classical.choice Quot.sound propext,,
+Occupancy.Qmiss_fpRef,Occupancy.Thm2,430,186,Classical.choice Quot.sound propext,,
+Occupancy.eval_expPoly_pos,Occupancy.Thm2,436,189,Classical.choice Quot.sound propext,,
+Occupancy.siteLikFP_zParam,Occupancy.Thm2,442,192,Classical.choice Quot.sound propext,,
+Occupancy.eval_site_factor,Occupancy.Thm2,469,198,Classical.choice Quot.sound propext,,
+Occupancy.log_neg_rootVal,Occupancy.Thm2,481,204,Classical.choice Quot.sound propext,,
+Occupancy.thm2_keys_of_prop,Occupancy.Thm2,490,207,Classical.choice Quot.sound propext,,
+Occupancy.thm2_part1,Occupancy.Thm2,633,210,Classical.choice Quot.sound propext,,
+Simulation.threshold_minimal,Simulation,6,6,Classical.choice Quot.sound propext,,
+Simulation.error_seven,Simulation,12,9,Classical.choice Quot.sound propext,,
+Simulation.error_positive,Simulation,15,12,Classical.choice Quot.sound propext,,
+Simulation.rank_two_split,Simulation,18,15,Classical.choice Quot.sound propext,,
+Simulation.endpoint,Simulation,23,18,Classical.choice Quot.sound propext,,
+Simulation.grid_growth,Simulation,32,22,Classical.choice Quot.sound propext,,
+Simulation.rounding,Simulation,39,27,Classical.choice Quot.sound propext,,
+Simulation.stability,Simulation,43,31,Classical.choice Quot.sound propext,,
+Simulation.grid_obstruction,Simulation,47,35,Classical.choice Quot.sound propext,,
+Schedules.totAdd,Schedules,5,5,Classical.choice Quot.sound propext,,
+Schedules.totScale,Schedules,13,8,Classical.choice Quot.sound propext,,
+Schedules.totNat,Schedules,21,11,Classical.choice Quot.sound propext,,
+Schedules.square,Schedules,32,14,Classical.choice Quot.sound propext,NewE.square,
+Schedules.totSub,Schedules,42,18,Classical.choice Quot.sound propext,,
+Schedules.totConst,Schedules,50,21,Classical.choice Quot.sound propext,,
+Schedules.shortForced,Schedules,59,24,Classical.choice Quot.sound propext,,
+Schedules.wordPoint,Schedules,79,33,Classical.choice Quot.sound propext,,
+Schedules.wordMean,Schedules,86,36,Classical.choice Quot.sound propext,,
+Schedules.pathPoint,Schedules,103,48,Classical.choice Quot.sound propext,,
+Schedules.totEq,Schedules,111,51,Quot.sound propext,,
+Schedules.matchingPath,Schedules,116,54,Classical.choice Quot.sound propext,,
+Schedules.oneSwitch,Schedules,142,60,Classical.choice Quot.sound propext,,
+Walks.walk_bound,Walks,7,7,Classical.choice Quot.sound propext,,
+Walks.first_walk,Walks,26,13,Classical.choice Quot.sound propext,,
+Walks.first_walk_attained,Walks,45,18,Classical.choice Quot.sound propext,,
+Walks.parity2,Walks,67,30,none,,
+Cutoff.monotone,Cutoff,13,13,Classical.choice Quot.sound propext,,
+Cutoff.fullRings,Cutoff,22,20,Classical.choice Quot.sound propext,,
+Cutoff.finalRing,Cutoff,27,22,Classical.choice Quot.sound propext,,
+Cutoff.cutoff,Cutoff,36,28,Classical.choice Quot.sound propext,,
+Cutoff.rank27,Cutoff,49,31,Classical.choice Quot.sound propext,,
